@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <Schedule xmlns="https://bytebloc.com" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="https://bytebloc.com https://ca.bytebloc.com/sk/Content/xsd/MainScheduleV5.xsd">
   <ScheduleInfo xmlns="">
-    <DataOutputDate>2026-12-04T16:55:24-06:00</DataOutputDate>
+    <DataOutputDate>2026-12-04T21:51:35-06:00</DataOutputDate>
     <SchedId>73130073195f4b579c2eb4f60111e87c</SchedId>
     <SchedTitle>EPOS December 2026</SchedTitle>
     <SchedDesc>As-worked</SchedDesc>
@@ -1339,8 +1339,16 @@
             <SchedProvider>
               <ProviderId>862762dbfe33491399347dfd54ff18d2</ProviderId>
               <ScheduledStart>2026-12-04T15:00:00-07:00</ScheduledStart>
-              <ScheduledEnd>2026-12-04T23:00:00-07:00</ScheduledEnd>
+              <ScheduledEnd>2026-12-04T21:00:00-07:00</ScheduledEnd>
               <WorkedStart>2026-12-04T15:00:00-07:00</WorkedStart>
+              <WorkedEnd>2026-12-04T21:00:00-07:00</WorkedEnd>
+              <HoursConfirmation>2026-12-04T19:47:04-06:00</HoursConfirmation>
+            </SchedProvider>
+            <SchedProvider>
+              <ProviderId>9c9189bf89964049ad0394d92dbb53a9</ProviderId>
+              <ScheduledStart>2026-12-04T21:00:00-07:00</ScheduledStart>
+              <ScheduledEnd>2026-12-04T23:00:00-07:00</ScheduledEnd>
+              <WorkedStart>2026-12-04T21:00:00-07:00</WorkedStart>
               <WorkedEnd>2026-12-04T23:00:00-07:00</WorkedEnd>
             </SchedProvider>
           </SchedProviderList>
