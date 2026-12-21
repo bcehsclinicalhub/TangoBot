@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <Schedule xmlns="https://bytebloc.com" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="https://bytebloc.com https://ca.bytebloc.com/sk/Content/xsd/MainScheduleV5.xsd">
   <ScheduleInfo xmlns="">
-    <DataOutputDate>2026-12-21T10:28:08-06:00</DataOutputDate>
+    <DataOutputDate>2026-12-21T17:26:32-06:00</DataOutputDate>
     <SchedId>73130073195f4b579c2eb4f60111e87c</SchedId>
     <SchedTitle>EPOS December 2026</SchedTitle>
     <SchedDesc>As-worked</SchedDesc>
@@ -2581,7 +2581,7 @@
           <ShiftId>59820dc1b98e4f83a7e1a824015ccc89</ShiftId>
           <SchedProviderList>
             <SchedProvider>
-              <ProviderId>24b131ab8c58434cb12281a1652df689</ProviderId>
+              <ProviderId>a144fc52605e43949300988c67b79dcc</ProviderId>
               <ScheduledStart>2026-12-25T07:00:00-07:00</ScheduledStart>
               <ScheduledEnd>2026-12-25T15:00:00-07:00</ScheduledEnd>
               <WorkedStart>2026-12-25T07:00:00-07:00</WorkedStart>
@@ -2639,8 +2639,15 @@
             <SchedProvider>
               <ProviderId>c58536932f874be6896aa2128b190916</ProviderId>
               <ScheduledStart>2026-12-26T07:00:00-07:00</ScheduledStart>
-              <ScheduledEnd>2026-12-26T15:00:00-07:00</ScheduledEnd>
+              <ScheduledEnd>2026-12-26T14:00:00-07:00</ScheduledEnd>
               <WorkedStart>2026-12-26T07:00:00-07:00</WorkedStart>
+              <WorkedEnd>2026-12-26T14:00:00-07:00</WorkedEnd>
+            </SchedProvider>
+            <SchedProvider>
+              <ProviderId>a144fc52605e43949300988c67b79dcc</ProviderId>
+              <ScheduledStart>2026-12-26T14:00:00-07:00</ScheduledStart>
+              <ScheduledEnd>2026-12-26T15:00:00-07:00</ScheduledEnd>
+              <WorkedStart>2026-12-26T14:00:00-07:00</WorkedStart>
               <WorkedEnd>2026-12-26T15:00:00-07:00</WorkedEnd>
             </SchedProvider>
           </SchedProviderList>
@@ -2658,8 +2665,15 @@
             <SchedProvider>
               <ProviderId>a144fc52605e43949300988c67b79dcc</ProviderId>
               <ScheduledStart>2026-12-26T18:00:00-07:00</ScheduledStart>
-              <ScheduledEnd>2026-12-27T00:00:00-07:00</ScheduledEnd>
+              <ScheduledEnd>2026-12-26T22:00:00-07:00</ScheduledEnd>
               <WorkedStart>2026-12-26T18:00:00-07:00</WorkedStart>
+              <WorkedEnd>2026-12-26T22:00:00-07:00</WorkedEnd>
+            </SchedProvider>
+            <SchedProvider>
+              <ProviderId>24b131ab8c58434cb12281a1652df689</ProviderId>
+              <ScheduledStart>2026-12-26T22:00:00-07:00</ScheduledStart>
+              <ScheduledEnd>2026-12-27T00:00:00-07:00</ScheduledEnd>
+              <WorkedStart>2026-12-26T22:00:00-07:00</WorkedStart>
               <WorkedEnd>2026-12-27T00:00:00-07:00</WorkedEnd>
             </SchedProvider>
           </SchedProviderList>
@@ -2936,10 +2950,17 @@
           <ShiftId>718a8e2b87df48d0bbe8a824015d02ca</ShiftId>
           <SchedProviderList>
             <SchedProvider>
-              <ProviderId>a144fc52605e43949300988c67b79dcc</ProviderId>
+              <ProviderId>24b131ab8c58434cb12281a1652df689</ProviderId>
               <ScheduledStart>2026-12-31T12:00:00-07:00</ScheduledStart>
-              <ScheduledEnd>2026-12-31T18:00:00-07:00</ScheduledEnd>
+              <ScheduledEnd>2026-12-31T15:00:00-07:00</ScheduledEnd>
               <WorkedStart>2026-12-31T12:00:00-07:00</WorkedStart>
+              <WorkedEnd>2026-12-31T15:00:00-07:00</WorkedEnd>
+            </SchedProvider>
+            <SchedProvider>
+              <ProviderId>a144fc52605e43949300988c67b79dcc</ProviderId>
+              <ScheduledStart>2026-12-31T15:00:00-07:00</ScheduledStart>
+              <ScheduledEnd>2026-12-31T18:00:00-07:00</ScheduledEnd>
+              <WorkedStart>2026-12-31T15:00:00-07:00</WorkedStart>
               <WorkedEnd>2026-12-31T18:00:00-07:00</WorkedEnd>
             </SchedProvider>
             <SchedProvider>
