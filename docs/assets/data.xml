@@ -1,12 +1,12 @@
 <?xml version="1.0" encoding="utf-8"?>
 <Schedule xmlns="https://bytebloc.com" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="https://bytebloc.com https://ca.bytebloc.com/sk/Content/xsd/MainScheduleV5.xsd">
   <ScheduleInfo xmlns="">
-    <DataOutputDate>2026-12-31T20:11:49-06:00</DataOutputDate>
-    <SchedId>73130073195f4b579c2eb4f60111e87c</SchedId>
-    <SchedTitle>EPOS December 2026</SchedTitle>
+    <DataOutputDate>2027-01-01T04:16:19-06:00</DataOutputDate>
+    <SchedId>6a0919bb80c04993af89b515010803d5</SchedId>
+    <SchedTitle>EPOS Final January 2027</SchedTitle>
     <SchedDesc>As-worked</SchedDesc>
-    <SchedStartDate>2026-12-01</SchedStartDate>
-    <SchedEndDate>2026-12-31</SchedEndDate>
+    <SchedStartDate>2027-01-01</SchedStartDate>
+    <SchedEndDate>2027-01-31</SchedEndDate>
     <SchedRole>AsWorked</SchedRole>
   </ScheduleInfo>
   <Group xmlns="">
@@ -39,6 +39,15 @@
         </Shift>
         <Shift>
           <SiteId>0f457fbe12da41bfa0534d19d488ab33</SiteId>
+          <ShiftId>77cfcf3c76c34942bc2ba824015d5876</ShiftId>
+          <ShiftName>Night 299MD4</ShiftName>
+          <ShiftAbbreviation>Nt299MD4</ShiftAbbreviation>
+          <ShiftStartTime>23:00</ShiftStartTime>
+          <ShiftEndTime>07:00</ShiftEndTime>
+          <ShiftHours>8</ShiftHours>
+        </Shift>
+        <Shift>
+          <SiteId>0f457fbe12da41bfa0534d19d488ab33</SiteId>
           <ShiftId>59820dc1b98e4f83a7e1a824015ccc89</ShiftId>
           <ShiftName>Day 299MD1</ShiftName>
           <ShiftAbbreviation>Day299MD1</ShiftAbbreviation>
@@ -53,15 +62,6 @@
           <ShiftAbbreviation>Eve299MD3</ShiftAbbreviation>
           <ShiftStartTime>15:00</ShiftStartTime>
           <ShiftEndTime>23:00</ShiftEndTime>
-          <ShiftHours>8</ShiftHours>
-        </Shift>
-        <Shift>
-          <SiteId>0f457fbe12da41bfa0534d19d488ab33</SiteId>
-          <ShiftId>77cfcf3c76c34942bc2ba824015d5876</ShiftId>
-          <ShiftName>Night 299MD4</ShiftName>
-          <ShiftAbbreviation>Nt299MD4</ShiftAbbreviation>
-          <ShiftStartTime>23:00</ShiftStartTime>
-          <ShiftEndTime>07:00</ShiftEndTime>
           <ShiftHours>8</ShiftHours>
         </Shift>
       </ShiftList>
@@ -1144,7 +1144,7 @@
   <DayList xmlns="">
     <Day>
       <DayNumber>1</DayNumber>
-      <DayDate>2026-12-01</DayDate>
+      <DayDate>2027-01-01</DayDate>
       <HolidayName></HolidayName>
       <Comment></Comment>
       <SchedShiftList>
@@ -1152,11 +1152,11 @@
           <ShiftId>59820dc1b98e4f83a7e1a824015ccc89</ShiftId>
           <SchedProviderList>
             <SchedProvider>
-              <ProviderId>64cdb51801324fe89aa0663d0c8ab79f</ProviderId>
-              <ScheduledStart>2026-12-01T07:00:00-07:00</ScheduledStart>
-              <ScheduledEnd>2026-12-01T15:00:00-07:00</ScheduledEnd>
-              <WorkedStart>2026-12-01T07:00:00-07:00</WorkedStart>
-              <WorkedEnd>2026-12-01T15:00:00-07:00</WorkedEnd>
+              <ProviderId>5e8549c694c84e64bd9bb19500bf6b3a</ProviderId>
+              <ScheduledStart>2027-01-01T07:00:00-07:00</ScheduledStart>
+              <ScheduledEnd>2027-01-01T15:00:00-07:00</ScheduledEnd>
+              <WorkedStart>2027-01-01T07:00:00-07:00</WorkedStart>
+              <WorkedEnd>2027-01-01T15:00:00-07:00</WorkedEnd>
             </SchedProvider>
           </SchedProviderList>
         </SchedShift>
@@ -1164,11 +1164,11 @@
           <ShiftId>718a8e2b87df48d0bbe8a824015d02ca</ShiftId>
           <SchedProviderList>
             <SchedProvider>
-              <ProviderId>acf91725e5ed4744b5c1a32ddf122bc0</ProviderId>
-              <ScheduledStart>2026-12-01T12:00:00-07:00</ScheduledStart>
-              <ScheduledEnd>2026-12-02T00:00:00-07:00</ScheduledEnd>
-              <WorkedStart>2026-12-01T12:00:00-07:00</WorkedStart>
-              <WorkedEnd>2026-12-02T00:00:00-07:00</WorkedEnd>
+              <ProviderId>cda2beca98f34d0a83cb50c46df9277f</ProviderId>
+              <ScheduledStart>2027-01-01T12:00:00-07:00</ScheduledStart>
+              <ScheduledEnd>2027-01-02T00:00:00-07:00</ScheduledEnd>
+              <WorkedStart>2027-01-01T12:00:00-07:00</WorkedStart>
+              <WorkedEnd>2027-01-02T00:00:00-07:00</WorkedEnd>
             </SchedProvider>
           </SchedProviderList>
         </SchedShift>
@@ -1176,11 +1176,11 @@
           <ShiftId>2980f0966b034ca8abd6a824015d3230</ShiftId>
           <SchedProviderList>
             <SchedProvider>
-              <ProviderId>478bf23ecc0e44c7b47723b1039754df</ProviderId>
-              <ScheduledStart>2026-12-01T15:00:00-07:00</ScheduledStart>
-              <ScheduledEnd>2026-12-01T23:00:00-07:00</ScheduledEnd>
-              <WorkedStart>2026-12-01T15:00:00-07:00</WorkedStart>
-              <WorkedEnd>2026-12-01T23:00:00-07:00</WorkedEnd>
+              <ProviderId>a73fa1668e934f1fac07ff7b3464706f</ProviderId>
+              <ScheduledStart>2027-01-01T15:00:00-07:00</ScheduledStart>
+              <ScheduledEnd>2027-01-01T23:00:00-07:00</ScheduledEnd>
+              <WorkedStart>2027-01-01T15:00:00-07:00</WorkedStart>
+              <WorkedEnd>2027-01-01T23:00:00-07:00</WorkedEnd>
             </SchedProvider>
           </SchedProviderList>
         </SchedShift>
@@ -1188,11 +1188,11 @@
           <ShiftId>77cfcf3c76c34942bc2ba824015d5876</ShiftId>
           <SchedProviderList>
             <SchedProvider>
-              <ProviderId>fb56956283964b11a35db19500bfd979</ProviderId>
-              <ScheduledStart>2026-12-01T23:00:00-07:00</ScheduledStart>
-              <ScheduledEnd>2026-12-02T07:00:00-07:00</ScheduledEnd>
-              <WorkedStart>2026-12-01T23:00:00-07:00</WorkedStart>
-              <WorkedEnd>2026-12-02T07:00:00-07:00</WorkedEnd>
+              <ProviderId>df126a9a62d6418e8229a65a74c5a201</ProviderId>
+              <ScheduledStart>2027-01-01T23:00:00-07:00</ScheduledStart>
+              <ScheduledEnd>2027-01-02T07:00:00-07:00</ScheduledEnd>
+              <WorkedStart>2027-01-01T23:00:00-07:00</WorkedStart>
+              <WorkedEnd>2027-01-02T07:00:00-07:00</WorkedEnd>
             </SchedProvider>
           </SchedProviderList>
         </SchedShift>
@@ -1200,7 +1200,7 @@
     </Day>
     <Day>
       <DayNumber>2</DayNumber>
-      <DayDate>2026-12-02</DayDate>
+      <DayDate>2027-01-02</DayDate>
       <HolidayName></HolidayName>
       <Comment></Comment>
       <SchedShiftList>
@@ -1208,11 +1208,11 @@
           <ShiftId>59820dc1b98e4f83a7e1a824015ccc89</ShiftId>
           <SchedProviderList>
             <SchedProvider>
-              <ProviderId>6b479240b5024bcdab1cd9544a02a69d</ProviderId>
-              <ScheduledStart>2026-12-02T07:00:00-07:00</ScheduledStart>
-              <ScheduledEnd>2026-12-02T15:00:00-07:00</ScheduledEnd>
-              <WorkedStart>2026-12-02T07:00:00-07:00</WorkedStart>
-              <WorkedEnd>2026-12-02T15:00:00-07:00</WorkedEnd>
+              <ProviderId>61ffff5fed0a4548ad48b19500bd07d1</ProviderId>
+              <ScheduledStart>2027-01-02T07:00:00-07:00</ScheduledStart>
+              <ScheduledEnd>2027-01-02T15:00:00-07:00</ScheduledEnd>
+              <WorkedStart>2027-01-02T07:00:00-07:00</WorkedStart>
+              <WorkedEnd>2027-01-02T15:00:00-07:00</WorkedEnd>
             </SchedProvider>
           </SchedProviderList>
         </SchedShift>
@@ -1220,11 +1220,11 @@
           <ShiftId>718a8e2b87df48d0bbe8a824015d02ca</ShiftId>
           <SchedProviderList>
             <SchedProvider>
-              <ProviderId>bfe1d627e80b4e679785e3c0cfe040c9</ProviderId>
-              <ScheduledStart>2026-12-02T12:00:00-07:00</ScheduledStart>
-              <ScheduledEnd>2026-12-03T00:00:00-07:00</ScheduledEnd>
-              <WorkedStart>2026-12-02T12:00:00-07:00</WorkedStart>
-              <WorkedEnd>2026-12-03T00:00:00-07:00</WorkedEnd>
+              <ProviderId>5e8549c694c84e64bd9bb19500bf6b3a</ProviderId>
+              <ScheduledStart>2027-01-02T12:00:00-07:00</ScheduledStart>
+              <ScheduledEnd>2027-01-03T00:00:00-07:00</ScheduledEnd>
+              <WorkedStart>2027-01-02T12:00:00-07:00</WorkedStart>
+              <WorkedEnd>2027-01-03T00:00:00-07:00</WorkedEnd>
             </SchedProvider>
           </SchedProviderList>
         </SchedShift>
@@ -1232,11 +1232,11 @@
           <ShiftId>2980f0966b034ca8abd6a824015d3230</ShiftId>
           <SchedProviderList>
             <SchedProvider>
-              <ProviderId>5e8549c694c84e64bd9bb19500bf6b3a</ProviderId>
-              <ScheduledStart>2026-12-02T15:00:00-07:00</ScheduledStart>
-              <ScheduledEnd>2026-12-02T23:00:00-07:00</ScheduledEnd>
-              <WorkedStart>2026-12-02T15:00:00-07:00</WorkedStart>
-              <WorkedEnd>2026-12-02T23:00:00-07:00</WorkedEnd>
+              <ProviderId>24b131ab8c58434cb12281a1652df689</ProviderId>
+              <ScheduledStart>2027-01-02T15:00:00-07:00</ScheduledStart>
+              <ScheduledEnd>2027-01-02T23:00:00-07:00</ScheduledEnd>
+              <WorkedStart>2027-01-02T15:00:00-07:00</WorkedStart>
+              <WorkedEnd>2027-01-02T23:00:00-07:00</WorkedEnd>
             </SchedProvider>
           </SchedProviderList>
         </SchedShift>
@@ -1244,11 +1244,11 @@
           <ShiftId>77cfcf3c76c34942bc2ba824015d5876</ShiftId>
           <SchedProviderList>
             <SchedProvider>
-              <ProviderId>c58536932f874be6896aa2128b190916</ProviderId>
-              <ScheduledStart>2026-12-02T23:00:00-07:00</ScheduledStart>
-              <ScheduledEnd>2026-12-03T07:00:00-07:00</ScheduledEnd>
-              <WorkedStart>2026-12-02T23:00:00-07:00</WorkedStart>
-              <WorkedEnd>2026-12-03T07:00:00-07:00</WorkedEnd>
+              <ProviderId>878961abf3b24a7bb1d3e773c1ae322f</ProviderId>
+              <ScheduledStart>2027-01-02T23:00:00-07:00</ScheduledStart>
+              <ScheduledEnd>2027-01-03T07:00:00-07:00</ScheduledEnd>
+              <WorkedStart>2027-01-02T23:00:00-07:00</WorkedStart>
+              <WorkedEnd>2027-01-03T07:00:00-07:00</WorkedEnd>
             </SchedProvider>
           </SchedProviderList>
         </SchedShift>
@@ -1256,7 +1256,7 @@
     </Day>
     <Day>
       <DayNumber>3</DayNumber>
-      <DayDate>2026-12-03</DayDate>
+      <DayDate>2027-01-03</DayDate>
       <HolidayName></HolidayName>
       <Comment></Comment>
       <SchedShiftList>
@@ -1264,11 +1264,11 @@
           <ShiftId>59820dc1b98e4f83a7e1a824015ccc89</ShiftId>
           <SchedProviderList>
             <SchedProvider>
-              <ProviderId>5dcfdc81f2d04a25be1be5a928259b29</ProviderId>
-              <ScheduledStart>2026-12-03T07:00:00-07:00</ScheduledStart>
-              <ScheduledEnd>2026-12-03T15:00:00-07:00</ScheduledEnd>
-              <WorkedStart>2026-12-03T07:00:00-07:00</WorkedStart>
-              <WorkedEnd>2026-12-03T15:00:00-07:00</WorkedEnd>
+              <ProviderId>61ffff5fed0a4548ad48b19500bd07d1</ProviderId>
+              <ScheduledStart>2027-01-03T07:00:00-07:00</ScheduledStart>
+              <ScheduledEnd>2027-01-03T15:00:00-07:00</ScheduledEnd>
+              <WorkedStart>2027-01-03T07:00:00-07:00</WorkedStart>
+              <WorkedEnd>2027-01-03T15:00:00-07:00</WorkedEnd>
             </SchedProvider>
           </SchedProviderList>
         </SchedShift>
@@ -1276,11 +1276,11 @@
           <ShiftId>718a8e2b87df48d0bbe8a824015d02ca</ShiftId>
           <SchedProviderList>
             <SchedProvider>
-              <ProviderId>862762dbfe33491399347dfd54ff18d2</ProviderId>
-              <ScheduledStart>2026-12-03T12:00:00-07:00</ScheduledStart>
-              <ScheduledEnd>2026-12-04T00:00:00-07:00</ScheduledEnd>
-              <WorkedStart>2026-12-03T12:00:00-07:00</WorkedStart>
-              <WorkedEnd>2026-12-04T00:00:00-07:00</WorkedEnd>
+              <ProviderId>bfe1d627e80b4e679785e3c0cfe040c9</ProviderId>
+              <ScheduledStart>2027-01-03T12:00:00-07:00</ScheduledStart>
+              <ScheduledEnd>2027-01-04T00:00:00-07:00</ScheduledEnd>
+              <WorkedStart>2027-01-03T12:00:00-07:00</WorkedStart>
+              <WorkedEnd>2027-01-04T00:00:00-07:00</WorkedEnd>
             </SchedProvider>
           </SchedProviderList>
         </SchedShift>
@@ -1288,11 +1288,11 @@
           <ShiftId>2980f0966b034ca8abd6a824015d3230</ShiftId>
           <SchedProviderList>
             <SchedProvider>
-              <ProviderId>a73fa1668e934f1fac07ff7b3464706f</ProviderId>
-              <ScheduledStart>2026-12-03T15:00:00-07:00</ScheduledStart>
-              <ScheduledEnd>2026-12-03T23:00:00-07:00</ScheduledEnd>
-              <WorkedStart>2026-12-03T15:00:00-07:00</WorkedStart>
-              <WorkedEnd>2026-12-03T23:00:00-07:00</WorkedEnd>
+              <ProviderId>1d441a3cffb444c083a1a9740160c6d1</ProviderId>
+              <ScheduledStart>2027-01-03T15:00:00-07:00</ScheduledStart>
+              <ScheduledEnd>2027-01-03T23:00:00-07:00</ScheduledEnd>
+              <WorkedStart>2027-01-03T15:00:00-07:00</WorkedStart>
+              <WorkedEnd>2027-01-03T23:00:00-07:00</WorkedEnd>
             </SchedProvider>
           </SchedProviderList>
         </SchedShift>
@@ -1300,11 +1300,11 @@
           <ShiftId>77cfcf3c76c34942bc2ba824015d5876</ShiftId>
           <SchedProviderList>
             <SchedProvider>
-              <ProviderId>e607b16d347e47a6989eb38a015ad0c9</ProviderId>
-              <ScheduledStart>2026-12-03T23:00:00-07:00</ScheduledStart>
-              <ScheduledEnd>2026-12-04T07:00:00-07:00</ScheduledEnd>
-              <WorkedStart>2026-12-03T23:00:00-07:00</WorkedStart>
-              <WorkedEnd>2026-12-04T07:00:00-07:00</WorkedEnd>
+              <ProviderId>64cdb51801324fe89aa0663d0c8ab79f</ProviderId>
+              <ScheduledStart>2027-01-03T23:00:00-07:00</ScheduledStart>
+              <ScheduledEnd>2027-01-04T07:00:00-07:00</ScheduledEnd>
+              <WorkedStart>2027-01-03T23:00:00-07:00</WorkedStart>
+              <WorkedEnd>2027-01-04T07:00:00-07:00</WorkedEnd>
             </SchedProvider>
           </SchedProviderList>
         </SchedShift>
@@ -1312,7 +1312,7 @@
     </Day>
     <Day>
       <DayNumber>4</DayNumber>
-      <DayDate>2026-12-04</DayDate>
+      <DayDate>2027-01-04</DayDate>
       <HolidayName></HolidayName>
       <Comment></Comment>
       <SchedShiftList>
@@ -1320,11 +1320,11 @@
           <ShiftId>59820dc1b98e4f83a7e1a824015ccc89</ShiftId>
           <SchedProviderList>
             <SchedProvider>
-              <ProviderId>878961abf3b24a7bb1d3e773c1ae322f</ProviderId>
-              <ScheduledStart>2026-12-04T07:00:00-07:00</ScheduledStart>
-              <ScheduledEnd>2026-12-04T15:00:00-07:00</ScheduledEnd>
-              <WorkedStart>2026-12-04T07:00:00-07:00</WorkedStart>
-              <WorkedEnd>2026-12-04T15:00:00-07:00</WorkedEnd>
+              <ProviderId>478bf23ecc0e44c7b47723b1039754df</ProviderId>
+              <ScheduledStart>2027-01-04T07:00:00-07:00</ScheduledStart>
+              <ScheduledEnd>2027-01-04T15:00:00-07:00</ScheduledEnd>
+              <WorkedStart>2027-01-04T07:00:00-07:00</WorkedStart>
+              <WorkedEnd>2027-01-04T15:00:00-07:00</WorkedEnd>
             </SchedProvider>
           </SchedProviderList>
         </SchedShift>
@@ -1332,11 +1332,11 @@
           <ShiftId>718a8e2b87df48d0bbe8a824015d02ca</ShiftId>
           <SchedProviderList>
             <SchedProvider>
-              <ProviderId>93bb0f5a896941988e139172ea5ca5e4</ProviderId>
-              <ScheduledStart>2026-12-04T12:00:00-07:00</ScheduledStart>
-              <ScheduledEnd>2026-12-05T00:00:00-07:00</ScheduledEnd>
-              <WorkedStart>2026-12-04T12:00:00-07:00</WorkedStart>
-              <WorkedEnd>2026-12-05T00:00:00-07:00</WorkedEnd>
+              <ProviderId>11890dc7746c4e48a783b38a0159e1a3</ProviderId>
+              <ScheduledStart>2027-01-04T12:00:00-07:00</ScheduledStart>
+              <ScheduledEnd>2027-01-05T00:00:00-07:00</ScheduledEnd>
+              <WorkedStart>2027-01-04T12:00:00-07:00</WorkedStart>
+              <WorkedEnd>2027-01-05T00:00:00-07:00</WorkedEnd>
             </SchedProvider>
           </SchedProviderList>
         </SchedShift>
@@ -1344,19 +1344,11 @@
           <ShiftId>2980f0966b034ca8abd6a824015d3230</ShiftId>
           <SchedProviderList>
             <SchedProvider>
-              <ProviderId>862762dbfe33491399347dfd54ff18d2</ProviderId>
-              <ScheduledStart>2026-12-04T15:00:00-07:00</ScheduledStart>
-              <ScheduledEnd>2026-12-04T21:00:00-07:00</ScheduledEnd>
-              <WorkedStart>2026-12-04T15:00:00-07:00</WorkedStart>
-              <WorkedEnd>2026-12-04T21:00:00-07:00</WorkedEnd>
-              <HoursConfirmation>2026-12-04T19:47:04-06:00</HoursConfirmation>
-            </SchedProvider>
-            <SchedProvider>
-              <ProviderId>9c9189bf89964049ad0394d92dbb53a9</ProviderId>
-              <ScheduledStart>2026-12-04T21:00:00-07:00</ScheduledStart>
-              <ScheduledEnd>2026-12-04T23:00:00-07:00</ScheduledEnd>
-              <WorkedStart>2026-12-04T21:00:00-07:00</WorkedStart>
-              <WorkedEnd>2026-12-04T23:00:00-07:00</WorkedEnd>
+              <ProviderId>93bb0f5a896941988e139172ea5ca5e4</ProviderId>
+              <ScheduledStart>2027-01-04T15:00:00-07:00</ScheduledStart>
+              <ScheduledEnd>2027-01-04T23:00:00-07:00</ScheduledEnd>
+              <WorkedStart>2027-01-04T15:00:00-07:00</WorkedStart>
+              <WorkedEnd>2027-01-04T23:00:00-07:00</WorkedEnd>
             </SchedProvider>
           </SchedProviderList>
         </SchedShift>
@@ -1364,11 +1356,11 @@
           <ShiftId>77cfcf3c76c34942bc2ba824015d5876</ShiftId>
           <SchedProviderList>
             <SchedProvider>
-              <ProviderId>11890dc7746c4e48a783b38a0159e1a3</ProviderId>
-              <ScheduledStart>2026-12-04T23:00:00-07:00</ScheduledStart>
-              <ScheduledEnd>2026-12-05T07:00:00-07:00</ScheduledEnd>
-              <WorkedStart>2026-12-04T23:00:00-07:00</WorkedStart>
-              <WorkedEnd>2026-12-05T07:00:00-07:00</WorkedEnd>
+              <ProviderId>e2a9ae0e84b44bd39569b38a0158fd44</ProviderId>
+              <ScheduledStart>2027-01-04T23:00:00-07:00</ScheduledStart>
+              <ScheduledEnd>2027-01-05T07:00:00-07:00</ScheduledEnd>
+              <WorkedStart>2027-01-04T23:00:00-07:00</WorkedStart>
+              <WorkedEnd>2027-01-05T07:00:00-07:00</WorkedEnd>
             </SchedProvider>
           </SchedProviderList>
         </SchedShift>
@@ -1376,7 +1368,7 @@
     </Day>
     <Day>
       <DayNumber>5</DayNumber>
-      <DayDate>2026-12-05</DayDate>
+      <DayDate>2027-01-05</DayDate>
       <HolidayName></HolidayName>
       <Comment></Comment>
       <SchedShiftList>
@@ -1384,11 +1376,11 @@
           <ShiftId>59820dc1b98e4f83a7e1a824015ccc89</ShiftId>
           <SchedProviderList>
             <SchedProvider>
-              <ProviderId>9c9189bf89964049ad0394d92dbb53a9</ProviderId>
-              <ScheduledStart>2026-12-05T07:00:00-07:00</ScheduledStart>
-              <ScheduledEnd>2026-12-05T15:00:00-07:00</ScheduledEnd>
-              <WorkedStart>2026-12-05T07:00:00-07:00</WorkedStart>
-              <WorkedEnd>2026-12-05T15:00:00-07:00</WorkedEnd>
+              <ProviderId>acb6fcca2a0f45e4b27659948c4e300a</ProviderId>
+              <ScheduledStart>2027-01-05T07:00:00-07:00</ScheduledStart>
+              <ScheduledEnd>2027-01-05T15:00:00-07:00</ScheduledEnd>
+              <WorkedStart>2027-01-05T07:00:00-07:00</WorkedStart>
+              <WorkedEnd>2027-01-05T15:00:00-07:00</WorkedEnd>
             </SchedProvider>
           </SchedProviderList>
         </SchedShift>
@@ -1396,11 +1388,11 @@
           <ShiftId>718a8e2b87df48d0bbe8a824015d02ca</ShiftId>
           <SchedProviderList>
             <SchedProvider>
-              <ProviderId>478bf23ecc0e44c7b47723b1039754df</ProviderId>
-              <ScheduledStart>2026-12-05T12:00:00-07:00</ScheduledStart>
-              <ScheduledEnd>2026-12-06T00:00:00-07:00</ScheduledEnd>
-              <WorkedStart>2026-12-05T12:00:00-07:00</WorkedStart>
-              <WorkedEnd>2026-12-06T00:00:00-07:00</WorkedEnd>
+              <ProviderId>6b479240b5024bcdab1cd9544a02a69d</ProviderId>
+              <ScheduledStart>2027-01-05T12:00:00-07:00</ScheduledStart>
+              <ScheduledEnd>2027-01-06T00:00:00-07:00</ScheduledEnd>
+              <WorkedStart>2027-01-05T12:00:00-07:00</WorkedStart>
+              <WorkedEnd>2027-01-06T00:00:00-07:00</WorkedEnd>
             </SchedProvider>
           </SchedProviderList>
         </SchedShift>
@@ -1408,11 +1400,11 @@
           <ShiftId>2980f0966b034ca8abd6a824015d3230</ShiftId>
           <SchedProviderList>
             <SchedProvider>
-              <ProviderId>a7cf6c02837d4fb984e97bdaf3a0cdc9</ProviderId>
-              <ScheduledStart>2026-12-05T15:00:00-07:00</ScheduledStart>
-              <ScheduledEnd>2026-12-05T23:00:00-07:00</ScheduledEnd>
-              <WorkedStart>2026-12-05T15:00:00-07:00</WorkedStart>
-              <WorkedEnd>2026-12-05T23:00:00-07:00</WorkedEnd>
+              <ProviderId>478bf23ecc0e44c7b47723b1039754df</ProviderId>
+              <ScheduledStart>2027-01-05T15:00:00-07:00</ScheduledStart>
+              <ScheduledEnd>2027-01-05T23:00:00-07:00</ScheduledEnd>
+              <WorkedStart>2027-01-05T15:00:00-07:00</WorkedStart>
+              <WorkedEnd>2027-01-05T23:00:00-07:00</WorkedEnd>
             </SchedProvider>
           </SchedProviderList>
         </SchedShift>
@@ -1420,11 +1412,11 @@
           <ShiftId>77cfcf3c76c34942bc2ba824015d5876</ShiftId>
           <SchedProviderList>
             <SchedProvider>
-              <ProviderId>e607b16d347e47a6989eb38a015ad0c9</ProviderId>
-              <ScheduledStart>2026-12-05T23:00:00-07:00</ScheduledStart>
-              <ScheduledEnd>2026-12-06T07:00:00-07:00</ScheduledEnd>
-              <WorkedStart>2026-12-05T23:00:00-07:00</WorkedStart>
-              <WorkedEnd>2026-12-06T07:00:00-07:00</WorkedEnd>
+              <ProviderId>c58536932f874be6896aa2128b190916</ProviderId>
+              <ScheduledStart>2027-01-05T23:00:00-07:00</ScheduledStart>
+              <ScheduledEnd>2027-01-06T07:00:00-07:00</ScheduledEnd>
+              <WorkedStart>2027-01-05T23:00:00-07:00</WorkedStart>
+              <WorkedEnd>2027-01-06T07:00:00-07:00</WorkedEnd>
             </SchedProvider>
           </SchedProviderList>
         </SchedShift>
@@ -1432,7 +1424,7 @@
     </Day>
     <Day>
       <DayNumber>6</DayNumber>
-      <DayDate>2026-12-06</DayDate>
+      <DayDate>2027-01-06</DayDate>
       <HolidayName></HolidayName>
       <Comment></Comment>
       <SchedShiftList>
@@ -1440,11 +1432,11 @@
           <ShiftId>59820dc1b98e4f83a7e1a824015ccc89</ShiftId>
           <SchedProviderList>
             <SchedProvider>
-              <ProviderId>61ffff5fed0a4548ad48b19500bd07d1</ProviderId>
-              <ScheduledStart>2026-12-06T07:00:00-07:00</ScheduledStart>
-              <ScheduledEnd>2026-12-06T15:00:00-07:00</ScheduledEnd>
-              <WorkedStart>2026-12-06T07:00:00-07:00</WorkedStart>
-              <WorkedEnd>2026-12-06T15:00:00-07:00</WorkedEnd>
+              <ProviderId>11890dc7746c4e48a783b38a0159e1a3</ProviderId>
+              <ScheduledStart>2027-01-06T07:00:00-07:00</ScheduledStart>
+              <ScheduledEnd>2027-01-06T15:00:00-07:00</ScheduledEnd>
+              <WorkedStart>2027-01-06T07:00:00-07:00</WorkedStart>
+              <WorkedEnd>2027-01-06T15:00:00-07:00</WorkedEnd>
             </SchedProvider>
           </SchedProviderList>
         </SchedShift>
@@ -1453,10 +1445,10 @@
           <SchedProviderList>
             <SchedProvider>
               <ProviderId>bfe1d627e80b4e679785e3c0cfe040c9</ProviderId>
-              <ScheduledStart>2026-12-06T12:00:00-07:00</ScheduledStart>
-              <ScheduledEnd>2026-12-07T00:00:00-07:00</ScheduledEnd>
-              <WorkedStart>2026-12-06T12:00:00-07:00</WorkedStart>
-              <WorkedEnd>2026-12-07T00:00:00-07:00</WorkedEnd>
+              <ScheduledStart>2027-01-06T12:00:00-07:00</ScheduledStart>
+              <ScheduledEnd>2027-01-07T00:00:00-07:00</ScheduledEnd>
+              <WorkedStart>2027-01-06T12:00:00-07:00</WorkedStart>
+              <WorkedEnd>2027-01-07T00:00:00-07:00</WorkedEnd>
             </SchedProvider>
           </SchedProviderList>
         </SchedShift>
@@ -1464,11 +1456,11 @@
           <ShiftId>2980f0966b034ca8abd6a824015d3230</ShiftId>
           <SchedProviderList>
             <SchedProvider>
-              <ProviderId>df126a9a62d6418e8229a65a74c5a201</ProviderId>
-              <ScheduledStart>2026-12-06T15:00:00-07:00</ScheduledStart>
-              <ScheduledEnd>2026-12-06T23:00:00-07:00</ScheduledEnd>
-              <WorkedStart>2026-12-06T15:00:00-07:00</WorkedStart>
-              <WorkedEnd>2026-12-06T23:00:00-07:00</WorkedEnd>
+              <ProviderId>a144fc52605e43949300988c67b79dcc</ProviderId>
+              <ScheduledStart>2027-01-06T15:00:00-07:00</ScheduledStart>
+              <ScheduledEnd>2027-01-06T23:00:00-07:00</ScheduledEnd>
+              <WorkedStart>2027-01-06T15:00:00-07:00</WorkedStart>
+              <WorkedEnd>2027-01-06T23:00:00-07:00</WorkedEnd>
             </SchedProvider>
           </SchedProviderList>
         </SchedShift>
@@ -1476,11 +1468,11 @@
           <ShiftId>77cfcf3c76c34942bc2ba824015d5876</ShiftId>
           <SchedProviderList>
             <SchedProvider>
-              <ProviderId>64cdb51801324fe89aa0663d0c8ab79f</ProviderId>
-              <ScheduledStart>2026-12-06T23:00:00-07:00</ScheduledStart>
-              <ScheduledEnd>2026-12-07T07:00:00-07:00</ScheduledEnd>
-              <WorkedStart>2026-12-06T23:00:00-07:00</WorkedStart>
-              <WorkedEnd>2026-12-07T07:00:00-07:00</WorkedEnd>
+              <ProviderId>a144fc52605e43949300988c67b79dcc</ProviderId>
+              <ScheduledStart>2027-01-06T23:00:00-07:00</ScheduledStart>
+              <ScheduledEnd>2027-01-07T07:00:00-07:00</ScheduledEnd>
+              <WorkedStart>2027-01-06T23:00:00-07:00</WorkedStart>
+              <WorkedEnd>2027-01-07T07:00:00-07:00</WorkedEnd>
             </SchedProvider>
           </SchedProviderList>
         </SchedShift>
@@ -1488,7 +1480,7 @@
     </Day>
     <Day>
       <DayNumber>7</DayNumber>
-      <DayDate>2026-12-07</DayDate>
+      <DayDate>2027-01-07</DayDate>
       <HolidayName></HolidayName>
       <Comment></Comment>
       <SchedShiftList>
@@ -1497,10 +1489,10 @@
           <SchedProviderList>
             <SchedProvider>
               <ProviderId>61ffff5fed0a4548ad48b19500bd07d1</ProviderId>
-              <ScheduledStart>2026-12-07T07:00:00-07:00</ScheduledStart>
-              <ScheduledEnd>2026-12-07T15:00:00-07:00</ScheduledEnd>
-              <WorkedStart>2026-12-07T07:00:00-07:00</WorkedStart>
-              <WorkedEnd>2026-12-07T15:00:00-07:00</WorkedEnd>
+              <ScheduledStart>2027-01-07T07:00:00-07:00</ScheduledStart>
+              <ScheduledEnd>2027-01-07T15:00:00-07:00</ScheduledEnd>
+              <WorkedStart>2027-01-07T07:00:00-07:00</WorkedStart>
+              <WorkedEnd>2027-01-07T15:00:00-07:00</WorkedEnd>
             </SchedProvider>
           </SchedProviderList>
         </SchedShift>
@@ -1508,18 +1500,11 @@
           <ShiftId>718a8e2b87df48d0bbe8a824015d02ca</ShiftId>
           <SchedProviderList>
             <SchedProvider>
-              <ProviderId>5dcfdc81f2d04a25be1be5a928259b29</ProviderId>
-              <ScheduledStart>2026-12-07T12:00:00-07:00</ScheduledStart>
-              <ScheduledEnd>2026-12-07T18:00:00-07:00</ScheduledEnd>
-              <WorkedStart>2026-12-07T12:00:00-07:00</WorkedStart>
-              <WorkedEnd>2026-12-07T18:00:00-07:00</WorkedEnd>
-            </SchedProvider>
-            <SchedProvider>
               <ProviderId>c58536932f874be6896aa2128b190916</ProviderId>
-              <ScheduledStart>2026-12-07T18:00:00-07:00</ScheduledStart>
-              <ScheduledEnd>2026-12-08T00:00:00-07:00</ScheduledEnd>
-              <WorkedStart>2026-12-07T18:00:00-07:00</WorkedStart>
-              <WorkedEnd>2026-12-08T00:00:00-07:00</WorkedEnd>
+              <ScheduledStart>2027-01-07T12:00:00-07:00</ScheduledStart>
+              <ScheduledEnd>2027-01-08T00:00:00-07:00</ScheduledEnd>
+              <WorkedStart>2027-01-07T12:00:00-07:00</WorkedStart>
+              <WorkedEnd>2027-01-08T00:00:00-07:00</WorkedEnd>
             </SchedProvider>
           </SchedProviderList>
         </SchedShift>
@@ -1527,11 +1512,11 @@
           <ShiftId>2980f0966b034ca8abd6a824015d3230</ShiftId>
           <SchedProviderList>
             <SchedProvider>
-              <ProviderId>878961abf3b24a7bb1d3e773c1ae322f</ProviderId>
-              <ScheduledStart>2026-12-07T15:00:00-07:00</ScheduledStart>
-              <ScheduledEnd>2026-12-07T23:00:00-07:00</ScheduledEnd>
-              <WorkedStart>2026-12-07T15:00:00-07:00</WorkedStart>
-              <WorkedEnd>2026-12-07T23:00:00-07:00</WorkedEnd>
+              <ProviderId>fb56956283964b11a35db19500bfd979</ProviderId>
+              <ScheduledStart>2027-01-07T15:00:00-07:00</ScheduledStart>
+              <ScheduledEnd>2027-01-07T23:00:00-07:00</ScheduledEnd>
+              <WorkedStart>2027-01-07T15:00:00-07:00</WorkedStart>
+              <WorkedEnd>2027-01-07T23:00:00-07:00</WorkedEnd>
             </SchedProvider>
           </SchedProviderList>
         </SchedShift>
@@ -1539,11 +1524,11 @@
           <ShiftId>77cfcf3c76c34942bc2ba824015d5876</ShiftId>
           <SchedProviderList>
             <SchedProvider>
-              <ProviderId>af6669f8880b41f9842db19500beb8da</ProviderId>
-              <ScheduledStart>2026-12-07T23:00:00-07:00</ScheduledStart>
-              <ScheduledEnd>2026-12-08T07:00:00-07:00</ScheduledEnd>
-              <WorkedStart>2026-12-07T23:00:00-07:00</WorkedStart>
-              <WorkedEnd>2026-12-08T07:00:00-07:00</WorkedEnd>
+              <ProviderId>77d36e6a29fb492e874d579da1b73a26</ProviderId>
+              <ScheduledStart>2027-01-07T23:00:00-07:00</ScheduledStart>
+              <ScheduledEnd>2027-01-08T07:00:00-07:00</ScheduledEnd>
+              <WorkedStart>2027-01-07T23:00:00-07:00</WorkedStart>
+              <WorkedEnd>2027-01-08T07:00:00-07:00</WorkedEnd>
             </SchedProvider>
           </SchedProviderList>
         </SchedShift>
@@ -1551,7 +1536,7 @@
     </Day>
     <Day>
       <DayNumber>8</DayNumber>
-      <DayDate>2026-12-08</DayDate>
+      <DayDate>2027-01-08</DayDate>
       <HolidayName></HolidayName>
       <Comment></Comment>
       <SchedShiftList>
@@ -1559,11 +1544,11 @@
           <ShiftId>59820dc1b98e4f83a7e1a824015ccc89</ShiftId>
           <SchedProviderList>
             <SchedProvider>
-              <ProviderId>11890dc7746c4e48a783b38a0159e1a3</ProviderId>
-              <ScheduledStart>2026-12-08T07:00:00-07:00</ScheduledStart>
-              <ScheduledEnd>2026-12-08T15:00:00-07:00</ScheduledEnd>
-              <WorkedStart>2026-12-08T07:00:00-07:00</WorkedStart>
-              <WorkedEnd>2026-12-08T15:00:00-07:00</WorkedEnd>
+              <ProviderId>af6669f8880b41f9842db19500beb8da</ProviderId>
+              <ScheduledStart>2027-01-08T07:00:00-07:00</ScheduledStart>
+              <ScheduledEnd>2027-01-08T15:00:00-07:00</ScheduledEnd>
+              <WorkedStart>2027-01-08T07:00:00-07:00</WorkedStart>
+              <WorkedEnd>2027-01-08T15:00:00-07:00</WorkedEnd>
             </SchedProvider>
           </SchedProviderList>
         </SchedShift>
@@ -1571,18 +1556,963 @@
           <ShiftId>718a8e2b87df48d0bbe8a824015d02ca</ShiftId>
           <SchedProviderList>
             <SchedProvider>
-              <ProviderId>cda2beca98f34d0a83cb50c46df9277f</ProviderId>
-              <ScheduledStart>2026-12-08T12:00:00-07:00</ScheduledStart>
-              <ScheduledEnd>2026-12-08T16:00:00-07:00</ScheduledEnd>
-              <WorkedStart>2026-12-08T12:00:00-07:00</WorkedStart>
-              <WorkedEnd>2026-12-08T16:00:00-07:00</WorkedEnd>
+              <ProviderId>64cdb51801324fe89aa0663d0c8ab79f</ProviderId>
+              <ScheduledStart>2027-01-08T12:00:00-07:00</ScheduledStart>
+              <ScheduledEnd>2027-01-09T00:00:00-07:00</ScheduledEnd>
+              <WorkedStart>2027-01-08T12:00:00-07:00</WorkedStart>
+              <WorkedEnd>2027-01-09T00:00:00-07:00</WorkedEnd>
             </SchedProvider>
+          </SchedProviderList>
+        </SchedShift>
+        <SchedShift>
+          <ShiftId>2980f0966b034ca8abd6a824015d3230</ShiftId>
+          <SchedProviderList>
+            <SchedProvider>
+              <ProviderId>af6669f8880b41f9842db19500beb8da</ProviderId>
+              <ScheduledStart>2027-01-08T15:00:00-07:00</ScheduledStart>
+              <ScheduledEnd>2027-01-08T23:00:00-07:00</ScheduledEnd>
+              <WorkedStart>2027-01-08T15:00:00-07:00</WorkedStart>
+              <WorkedEnd>2027-01-08T23:00:00-07:00</WorkedEnd>
+            </SchedProvider>
+          </SchedProviderList>
+        </SchedShift>
+        <SchedShift>
+          <ShiftId>77cfcf3c76c34942bc2ba824015d5876</ShiftId>
+          <SchedProviderList>
+            <SchedProvider>
+              <ProviderId>e2a9ae0e84b44bd39569b38a0158fd44</ProviderId>
+              <ScheduledStart>2027-01-08T23:00:00-07:00</ScheduledStart>
+              <ScheduledEnd>2027-01-09T07:00:00-07:00</ScheduledEnd>
+              <WorkedStart>2027-01-08T23:00:00-07:00</WorkedStart>
+              <WorkedEnd>2027-01-09T07:00:00-07:00</WorkedEnd>
+            </SchedProvider>
+          </SchedProviderList>
+        </SchedShift>
+      </SchedShiftList>
+    </Day>
+    <Day>
+      <DayNumber>9</DayNumber>
+      <DayDate>2027-01-09</DayDate>
+      <HolidayName></HolidayName>
+      <Comment></Comment>
+      <SchedShiftList>
+        <SchedShift>
+          <ShiftId>59820dc1b98e4f83a7e1a824015ccc89</ShiftId>
+          <SchedProviderList>
+            <SchedProvider>
+              <ProviderId>64cdb51801324fe89aa0663d0c8ab79f</ProviderId>
+              <ScheduledStart>2027-01-09T07:00:00-07:00</ScheduledStart>
+              <ScheduledEnd>2027-01-09T15:00:00-07:00</ScheduledEnd>
+              <WorkedStart>2027-01-09T07:00:00-07:00</WorkedStart>
+              <WorkedEnd>2027-01-09T15:00:00-07:00</WorkedEnd>
+            </SchedProvider>
+          </SchedProviderList>
+        </SchedShift>
+        <SchedShift>
+          <ShiftId>718a8e2b87df48d0bbe8a824015d02ca</ShiftId>
+          <SchedProviderList>
+            <SchedProvider>
+              <ProviderId>e586b25fbe404794ad24b3ae0064c372</ProviderId>
+              <ScheduledStart>2027-01-09T12:00:00-07:00</ScheduledStart>
+              <ScheduledEnd>2027-01-10T00:00:00-07:00</ScheduledEnd>
+              <WorkedStart>2027-01-09T12:00:00-07:00</WorkedStart>
+              <WorkedEnd>2027-01-10T00:00:00-07:00</WorkedEnd>
+            </SchedProvider>
+          </SchedProviderList>
+        </SchedShift>
+        <SchedShift>
+          <ShiftId>2980f0966b034ca8abd6a824015d3230</ShiftId>
+          <SchedProviderList>
+            <SchedProvider>
+              <ProviderId>a7cf6c02837d4fb984e97bdaf3a0cdc9</ProviderId>
+              <ScheduledStart>2027-01-09T15:00:00-07:00</ScheduledStart>
+              <ScheduledEnd>2027-01-09T23:00:00-07:00</ScheduledEnd>
+              <WorkedStart>2027-01-09T15:00:00-07:00</WorkedStart>
+              <WorkedEnd>2027-01-09T23:00:00-07:00</WorkedEnd>
+            </SchedProvider>
+          </SchedProviderList>
+        </SchedShift>
+        <SchedShift>
+          <ShiftId>77cfcf3c76c34942bc2ba824015d5876</ShiftId>
+          <SchedProviderList>
+            <SchedProvider>
+              <ProviderId>a144fc52605e43949300988c67b79dcc</ProviderId>
+              <ScheduledStart>2027-01-09T23:00:00-07:00</ScheduledStart>
+              <ScheduledEnd>2027-01-10T07:00:00-07:00</ScheduledEnd>
+              <WorkedStart>2027-01-09T23:00:00-07:00</WorkedStart>
+              <WorkedEnd>2027-01-10T07:00:00-07:00</WorkedEnd>
+            </SchedProvider>
+          </SchedProviderList>
+        </SchedShift>
+      </SchedShiftList>
+    </Day>
+    <Day>
+      <DayNumber>10</DayNumber>
+      <DayDate>2027-01-10</DayDate>
+      <HolidayName></HolidayName>
+      <Comment></Comment>
+      <SchedShiftList>
+        <SchedShift>
+          <ShiftId>59820dc1b98e4f83a7e1a824015ccc89</ShiftId>
+          <SchedProviderList>
+            <SchedProvider>
+              <ProviderId>77d36e6a29fb492e874d579da1b73a26</ProviderId>
+              <ScheduledStart>2027-01-10T07:00:00-07:00</ScheduledStart>
+              <ScheduledEnd>2027-01-10T15:00:00-07:00</ScheduledEnd>
+              <WorkedStart>2027-01-10T07:00:00-07:00</WorkedStart>
+              <WorkedEnd>2027-01-10T15:00:00-07:00</WorkedEnd>
+            </SchedProvider>
+          </SchedProviderList>
+        </SchedShift>
+        <SchedShift>
+          <ShiftId>718a8e2b87df48d0bbe8a824015d02ca</ShiftId>
+          <SchedProviderList>
+            <SchedProvider>
+              <ProviderId>a144fc52605e43949300988c67b79dcc</ProviderId>
+              <ScheduledStart>2027-01-10T12:00:00-07:00</ScheduledStart>
+              <ScheduledEnd>2027-01-11T00:00:00-07:00</ScheduledEnd>
+              <WorkedStart>2027-01-10T12:00:00-07:00</WorkedStart>
+              <WorkedEnd>2027-01-11T00:00:00-07:00</WorkedEnd>
+            </SchedProvider>
+          </SchedProviderList>
+        </SchedShift>
+        <SchedShift>
+          <ShiftId>2980f0966b034ca8abd6a824015d3230</ShiftId>
+          <SchedProviderList>
+            <SchedProvider>
+              <ProviderId>862762dbfe33491399347dfd54ff18d2</ProviderId>
+              <ScheduledStart>2027-01-10T15:00:00-07:00</ScheduledStart>
+              <ScheduledEnd>2027-01-10T23:00:00-07:00</ScheduledEnd>
+              <WorkedStart>2027-01-10T15:00:00-07:00</WorkedStart>
+              <WorkedEnd>2027-01-10T23:00:00-07:00</WorkedEnd>
+            </SchedProvider>
+          </SchedProviderList>
+        </SchedShift>
+        <SchedShift>
+          <ShiftId>77cfcf3c76c34942bc2ba824015d5876</ShiftId>
+          <SchedProviderList>
+            <SchedProvider>
+              <ProviderId>93bb0f5a896941988e139172ea5ca5e4</ProviderId>
+              <ScheduledStart>2027-01-10T23:00:00-07:00</ScheduledStart>
+              <ScheduledEnd>2027-01-11T07:00:00-07:00</ScheduledEnd>
+              <WorkedStart>2027-01-10T23:00:00-07:00</WorkedStart>
+              <WorkedEnd>2027-01-11T07:00:00-07:00</WorkedEnd>
+            </SchedProvider>
+          </SchedProviderList>
+        </SchedShift>
+      </SchedShiftList>
+    </Day>
+    <Day>
+      <DayNumber>11</DayNumber>
+      <DayDate>2027-01-11</DayDate>
+      <HolidayName></HolidayName>
+      <Comment></Comment>
+      <SchedShiftList>
+        <SchedShift>
+          <ShiftId>59820dc1b98e4f83a7e1a824015ccc89</ShiftId>
+          <SchedProviderList>
+            <SchedProvider>
+              <ProviderId>af6669f8880b41f9842db19500beb8da</ProviderId>
+              <ScheduledStart>2027-01-11T07:00:00-07:00</ScheduledStart>
+              <ScheduledEnd>2027-01-11T15:00:00-07:00</ScheduledEnd>
+              <WorkedStart>2027-01-11T07:00:00-07:00</WorkedStart>
+              <WorkedEnd>2027-01-11T15:00:00-07:00</WorkedEnd>
+            </SchedProvider>
+          </SchedProviderList>
+        </SchedShift>
+        <SchedShift>
+          <ShiftId>718a8e2b87df48d0bbe8a824015d02ca</ShiftId>
+          <SchedProviderList>
+            <SchedProvider>
+              <ProviderId>478bf23ecc0e44c7b47723b1039754df</ProviderId>
+              <ScheduledStart>2027-01-11T12:00:00-07:00</ScheduledStart>
+              <ScheduledEnd>2027-01-12T00:00:00-07:00</ScheduledEnd>
+              <WorkedStart>2027-01-11T12:00:00-07:00</WorkedStart>
+              <WorkedEnd>2027-01-12T00:00:00-07:00</WorkedEnd>
+            </SchedProvider>
+          </SchedProviderList>
+        </SchedShift>
+        <SchedShift>
+          <ShiftId>2980f0966b034ca8abd6a824015d3230</ShiftId>
+          <SchedProviderList>
+            <SchedProvider>
+              <ProviderId>24b131ab8c58434cb12281a1652df689</ProviderId>
+              <ScheduledStart>2027-01-11T15:00:00-07:00</ScheduledStart>
+              <ScheduledEnd>2027-01-11T23:00:00-07:00</ScheduledEnd>
+              <WorkedStart>2027-01-11T15:00:00-07:00</WorkedStart>
+              <WorkedEnd>2027-01-11T23:00:00-07:00</WorkedEnd>
+            </SchedProvider>
+          </SchedProviderList>
+        </SchedShift>
+        <SchedShift>
+          <ShiftId>77cfcf3c76c34942bc2ba824015d5876</ShiftId>
+          <SchedProviderList>
+            <SchedProvider>
+              <ProviderId>11890dc7746c4e48a783b38a0159e1a3</ProviderId>
+              <ScheduledStart>2027-01-11T23:00:00-07:00</ScheduledStart>
+              <ScheduledEnd>2027-01-12T07:00:00-07:00</ScheduledEnd>
+              <WorkedStart>2027-01-11T23:00:00-07:00</WorkedStart>
+              <WorkedEnd>2027-01-12T07:00:00-07:00</WorkedEnd>
+            </SchedProvider>
+          </SchedProviderList>
+        </SchedShift>
+      </SchedShiftList>
+    </Day>
+    <Day>
+      <DayNumber>12</DayNumber>
+      <DayDate>2027-01-12</DayDate>
+      <HolidayName></HolidayName>
+      <Comment></Comment>
+      <SchedShiftList>
+        <SchedShift>
+          <ShiftId>59820dc1b98e4f83a7e1a824015ccc89</ShiftId>
+          <SchedProviderList>
+            <SchedProvider>
+              <ProviderId>878961abf3b24a7bb1d3e773c1ae322f</ProviderId>
+              <ScheduledStart>2027-01-12T07:00:00-07:00</ScheduledStart>
+              <ScheduledEnd>2027-01-12T15:00:00-07:00</ScheduledEnd>
+              <WorkedStart>2027-01-12T07:00:00-07:00</WorkedStart>
+              <WorkedEnd>2027-01-12T15:00:00-07:00</WorkedEnd>
+            </SchedProvider>
+          </SchedProviderList>
+        </SchedShift>
+        <SchedShift>
+          <ShiftId>718a8e2b87df48d0bbe8a824015d02ca</ShiftId>
+          <SchedProviderList>
+            <SchedProvider>
+              <ProviderId>24b131ab8c58434cb12281a1652df689</ProviderId>
+              <ScheduledStart>2027-01-12T12:00:00-07:00</ScheduledStart>
+              <ScheduledEnd>2027-01-13T00:00:00-07:00</ScheduledEnd>
+              <WorkedStart>2027-01-12T12:00:00-07:00</WorkedStart>
+              <WorkedEnd>2027-01-13T00:00:00-07:00</WorkedEnd>
+            </SchedProvider>
+          </SchedProviderList>
+        </SchedShift>
+        <SchedShift>
+          <ShiftId>2980f0966b034ca8abd6a824015d3230</ShiftId>
+          <SchedProviderList>
+            <SchedProvider>
+              <ProviderId>acdc857e6a36438f8307040968fefeef</ProviderId>
+              <ScheduledStart>2027-01-12T15:00:00-07:00</ScheduledStart>
+              <ScheduledEnd>2027-01-12T23:00:00-07:00</ScheduledEnd>
+              <WorkedStart>2027-01-12T15:00:00-07:00</WorkedStart>
+              <WorkedEnd>2027-01-12T23:00:00-07:00</WorkedEnd>
+            </SchedProvider>
+          </SchedProviderList>
+        </SchedShift>
+        <SchedShift>
+          <ShiftId>77cfcf3c76c34942bc2ba824015d5876</ShiftId>
+          <SchedProviderList>
+            <SchedProvider>
+              <ProviderId>77d36e6a29fb492e874d579da1b73a26</ProviderId>
+              <ScheduledStart>2027-01-12T23:00:00-07:00</ScheduledStart>
+              <ScheduledEnd>2027-01-13T07:00:00-07:00</ScheduledEnd>
+              <WorkedStart>2027-01-12T23:00:00-07:00</WorkedStart>
+              <WorkedEnd>2027-01-13T07:00:00-07:00</WorkedEnd>
+            </SchedProvider>
+          </SchedProviderList>
+        </SchedShift>
+      </SchedShiftList>
+    </Day>
+    <Day>
+      <DayNumber>13</DayNumber>
+      <DayDate>2027-01-13</DayDate>
+      <HolidayName></HolidayName>
+      <Comment></Comment>
+      <SchedShiftList>
+        <SchedShift>
+          <ShiftId>59820dc1b98e4f83a7e1a824015ccc89</ShiftId>
+          <SchedProviderList>
+            <SchedProvider>
+              <ProviderId>93bb0f5a896941988e139172ea5ca5e4</ProviderId>
+              <ScheduledStart>2027-01-13T07:00:00-07:00</ScheduledStart>
+              <ScheduledEnd>2027-01-13T15:00:00-07:00</ScheduledEnd>
+              <WorkedStart>2027-01-13T07:00:00-07:00</WorkedStart>
+              <WorkedEnd>2027-01-13T15:00:00-07:00</WorkedEnd>
+            </SchedProvider>
+          </SchedProviderList>
+        </SchedShift>
+        <SchedShift>
+          <ShiftId>718a8e2b87df48d0bbe8a824015d02ca</ShiftId>
+          <SchedProviderList>
+            <SchedProvider>
+              <ProviderId>9df10bfe84c64b2d8192b38a015e1063</ProviderId>
+              <ScheduledStart>2027-01-13T12:00:00-07:00</ScheduledStart>
+              <ScheduledEnd>2027-01-14T00:00:00-07:00</ScheduledEnd>
+              <WorkedStart>2027-01-13T12:00:00-07:00</WorkedStart>
+              <WorkedEnd>2027-01-14T00:00:00-07:00</WorkedEnd>
+            </SchedProvider>
+          </SchedProviderList>
+        </SchedShift>
+        <SchedShift>
+          <ShiftId>2980f0966b034ca8abd6a824015d3230</ShiftId>
+          <SchedProviderList>
+            <SchedProvider>
+              <ProviderId>478bf23ecc0e44c7b47723b1039754df</ProviderId>
+              <ScheduledStart>2027-01-13T15:00:00-07:00</ScheduledStart>
+              <ScheduledEnd>2027-01-13T23:00:00-07:00</ScheduledEnd>
+              <WorkedStart>2027-01-13T15:00:00-07:00</WorkedStart>
+              <WorkedEnd>2027-01-13T23:00:00-07:00</WorkedEnd>
+            </SchedProvider>
+          </SchedProviderList>
+        </SchedShift>
+        <SchedShift>
+          <ShiftId>77cfcf3c76c34942bc2ba824015d5876</ShiftId>
+          <SchedProviderList>
+            <SchedProvider>
+              <ProviderId>6b479240b5024bcdab1cd9544a02a69d</ProviderId>
+              <ScheduledStart>2027-01-13T23:00:00-07:00</ScheduledStart>
+              <ScheduledEnd>2027-01-14T07:00:00-07:00</ScheduledEnd>
+              <WorkedStart>2027-01-13T23:00:00-07:00</WorkedStart>
+              <WorkedEnd>2027-01-14T07:00:00-07:00</WorkedEnd>
+            </SchedProvider>
+          </SchedProviderList>
+        </SchedShift>
+      </SchedShiftList>
+    </Day>
+    <Day>
+      <DayNumber>14</DayNumber>
+      <DayDate>2027-01-14</DayDate>
+      <HolidayName></HolidayName>
+      <Comment></Comment>
+      <SchedShiftList>
+        <SchedShift>
+          <ShiftId>59820dc1b98e4f83a7e1a824015ccc89</ShiftId>
+          <SchedProviderList>
+            <SchedProvider>
+              <ProviderId>5dcfdc81f2d04a25be1be5a928259b29</ProviderId>
+              <ScheduledStart>2027-01-14T07:00:00-07:00</ScheduledStart>
+              <ScheduledEnd>2027-01-14T15:00:00-07:00</ScheduledEnd>
+              <WorkedStart>2027-01-14T07:00:00-07:00</WorkedStart>
+              <WorkedEnd>2027-01-14T15:00:00-07:00</WorkedEnd>
+            </SchedProvider>
+          </SchedProviderList>
+        </SchedShift>
+        <SchedShift>
+          <ShiftId>718a8e2b87df48d0bbe8a824015d02ca</ShiftId>
+          <SchedProviderList>
+            <SchedProvider>
+              <ProviderId>9c9189bf89964049ad0394d92dbb53a9</ProviderId>
+              <ScheduledStart>2027-01-14T12:00:00-07:00</ScheduledStart>
+              <ScheduledEnd>2027-01-15T00:00:00-07:00</ScheduledEnd>
+              <WorkedStart>2027-01-14T12:00:00-07:00</WorkedStart>
+              <WorkedEnd>2027-01-15T00:00:00-07:00</WorkedEnd>
+            </SchedProvider>
+          </SchedProviderList>
+        </SchedShift>
+        <SchedShift>
+          <ShiftId>2980f0966b034ca8abd6a824015d3230</ShiftId>
+          <SchedProviderList>
             <SchedProvider>
               <ProviderId>a73fa1668e934f1fac07ff7b3464706f</ProviderId>
-              <ScheduledStart>2026-12-08T16:00:00-07:00</ScheduledStart>
-              <ScheduledEnd>2026-12-09T00:00:00-07:00</ScheduledEnd>
-              <WorkedStart>2026-12-08T16:00:00-07:00</WorkedStart>
-              <WorkedEnd>2026-12-09T00:00:00-07:00</WorkedEnd>
+              <ScheduledStart>2027-01-14T15:00:00-07:00</ScheduledStart>
+              <ScheduledEnd>2027-01-14T23:00:00-07:00</ScheduledEnd>
+              <WorkedStart>2027-01-14T15:00:00-07:00</WorkedStart>
+              <WorkedEnd>2027-01-14T23:00:00-07:00</WorkedEnd>
+            </SchedProvider>
+          </SchedProviderList>
+        </SchedShift>
+        <SchedShift>
+          <ShiftId>77cfcf3c76c34942bc2ba824015d5876</ShiftId>
+          <SchedProviderList>
+            <SchedProvider>
+              <ProviderId>c58536932f874be6896aa2128b190916</ProviderId>
+              <ScheduledStart>2027-01-14T23:00:00-07:00</ScheduledStart>
+              <ScheduledEnd>2027-01-15T07:00:00-07:00</ScheduledEnd>
+              <WorkedStart>2027-01-14T23:00:00-07:00</WorkedStart>
+              <WorkedEnd>2027-01-15T07:00:00-07:00</WorkedEnd>
+            </SchedProvider>
+          </SchedProviderList>
+        </SchedShift>
+      </SchedShiftList>
+    </Day>
+    <Day>
+      <DayNumber>15</DayNumber>
+      <DayDate>2027-01-15</DayDate>
+      <HolidayName></HolidayName>
+      <Comment></Comment>
+      <SchedShiftList>
+        <SchedShift>
+          <ShiftId>59820dc1b98e4f83a7e1a824015ccc89</ShiftId>
+          <SchedProviderList>
+            <SchedProvider>
+              <ProviderId>e2a9ae0e84b44bd39569b38a0158fd44</ProviderId>
+              <ScheduledStart>2027-01-15T07:00:00-07:00</ScheduledStart>
+              <ScheduledEnd>2027-01-15T15:00:00-07:00</ScheduledEnd>
+              <WorkedStart>2027-01-15T07:00:00-07:00</WorkedStart>
+              <WorkedEnd>2027-01-15T15:00:00-07:00</WorkedEnd>
+            </SchedProvider>
+          </SchedProviderList>
+        </SchedShift>
+        <SchedShift>
+          <ShiftId>718a8e2b87df48d0bbe8a824015d02ca</ShiftId>
+          <SchedProviderList>
+            <SchedProvider>
+              <ProviderId>af6669f8880b41f9842db19500beb8da</ProviderId>
+              <ScheduledStart>2027-01-15T12:00:00-07:00</ScheduledStart>
+              <ScheduledEnd>2027-01-16T00:00:00-07:00</ScheduledEnd>
+              <WorkedStart>2027-01-15T12:00:00-07:00</WorkedStart>
+              <WorkedEnd>2027-01-16T00:00:00-07:00</WorkedEnd>
+            </SchedProvider>
+          </SchedProviderList>
+        </SchedShift>
+        <SchedShift>
+          <ShiftId>2980f0966b034ca8abd6a824015d3230</ShiftId>
+          <SchedProviderList>
+            <SchedProvider>
+              <ProviderId>15eb6bf6b49e4d3dbc72994d4817efe3</ProviderId>
+              <ScheduledStart>2027-01-15T15:00:00-07:00</ScheduledStart>
+              <ScheduledEnd>2027-01-15T23:00:00-07:00</ScheduledEnd>
+              <WorkedStart>2027-01-15T15:00:00-07:00</WorkedStart>
+              <WorkedEnd>2027-01-15T23:00:00-07:00</WorkedEnd>
+            </SchedProvider>
+          </SchedProviderList>
+        </SchedShift>
+        <SchedShift>
+          <ShiftId>77cfcf3c76c34942bc2ba824015d5876</ShiftId>
+          <SchedProviderList>
+            <SchedProvider>
+              <ProviderId>6b479240b5024bcdab1cd9544a02a69d</ProviderId>
+              <ScheduledStart>2027-01-15T23:00:00-07:00</ScheduledStart>
+              <ScheduledEnd>2027-01-16T07:00:00-07:00</ScheduledEnd>
+              <WorkedStart>2027-01-15T23:00:00-07:00</WorkedStart>
+              <WorkedEnd>2027-01-16T07:00:00-07:00</WorkedEnd>
+            </SchedProvider>
+          </SchedProviderList>
+        </SchedShift>
+      </SchedShiftList>
+    </Day>
+    <Day>
+      <DayNumber>16</DayNumber>
+      <DayDate>2027-01-16</DayDate>
+      <HolidayName></HolidayName>
+      <Comment></Comment>
+      <SchedShiftList>
+        <SchedShift>
+          <ShiftId>59820dc1b98e4f83a7e1a824015ccc89</ShiftId>
+          <SchedProviderList>
+            <SchedProvider>
+              <ProviderId>77d36e6a29fb492e874d579da1b73a26</ProviderId>
+              <ScheduledStart>2027-01-16T07:00:00-07:00</ScheduledStart>
+              <ScheduledEnd>2027-01-16T15:00:00-07:00</ScheduledEnd>
+              <WorkedStart>2027-01-16T07:00:00-07:00</WorkedStart>
+              <WorkedEnd>2027-01-16T15:00:00-07:00</WorkedEnd>
+            </SchedProvider>
+          </SchedProviderList>
+        </SchedShift>
+        <SchedShift>
+          <ShiftId>718a8e2b87df48d0bbe8a824015d02ca</ShiftId>
+          <SchedProviderList>
+            <SchedProvider>
+              <ProviderId>6b479240b5024bcdab1cd9544a02a69d</ProviderId>
+              <ScheduledStart>2027-01-16T12:00:00-07:00</ScheduledStart>
+              <ScheduledEnd>2027-01-17T00:00:00-07:00</ScheduledEnd>
+              <WorkedStart>2027-01-16T12:00:00-07:00</WorkedStart>
+              <WorkedEnd>2027-01-17T00:00:00-07:00</WorkedEnd>
+            </SchedProvider>
+          </SchedProviderList>
+        </SchedShift>
+        <SchedShift>
+          <ShiftId>2980f0966b034ca8abd6a824015d3230</ShiftId>
+          <SchedProviderList>
+            <SchedProvider>
+              <ProviderId>93bb0f5a896941988e139172ea5ca5e4</ProviderId>
+              <ScheduledStart>2027-01-16T15:00:00-07:00</ScheduledStart>
+              <ScheduledEnd>2027-01-16T23:00:00-07:00</ScheduledEnd>
+              <WorkedStart>2027-01-16T15:00:00-07:00</WorkedStart>
+              <WorkedEnd>2027-01-16T23:00:00-07:00</WorkedEnd>
+            </SchedProvider>
+          </SchedProviderList>
+        </SchedShift>
+        <SchedShift>
+          <ShiftId>77cfcf3c76c34942bc2ba824015d5876</ShiftId>
+          <SchedProviderList>
+            <SchedProvider>
+              <ProviderId>acdc857e6a36438f8307040968fefeef</ProviderId>
+              <ScheduledStart>2027-01-16T23:00:00-07:00</ScheduledStart>
+              <ScheduledEnd>2027-01-17T07:00:00-07:00</ScheduledEnd>
+              <WorkedStart>2027-01-16T23:00:00-07:00</WorkedStart>
+              <WorkedEnd>2027-01-17T07:00:00-07:00</WorkedEnd>
+            </SchedProvider>
+          </SchedProviderList>
+        </SchedShift>
+      </SchedShiftList>
+    </Day>
+    <Day>
+      <DayNumber>17</DayNumber>
+      <DayDate>2027-01-17</DayDate>
+      <HolidayName></HolidayName>
+      <Comment></Comment>
+      <SchedShiftList>
+        <SchedShift>
+          <ShiftId>59820dc1b98e4f83a7e1a824015ccc89</ShiftId>
+          <SchedProviderList>
+            <SchedProvider>
+              <ProviderId>9c9189bf89964049ad0394d92dbb53a9</ProviderId>
+              <ScheduledStart>2027-01-17T07:00:00-07:00</ScheduledStart>
+              <ScheduledEnd>2027-01-17T15:00:00-07:00</ScheduledEnd>
+              <WorkedStart>2027-01-17T07:00:00-07:00</WorkedStart>
+              <WorkedEnd>2027-01-17T15:00:00-07:00</WorkedEnd>
+            </SchedProvider>
+          </SchedProviderList>
+        </SchedShift>
+        <SchedShift>
+          <ShiftId>718a8e2b87df48d0bbe8a824015d02ca</ShiftId>
+          <SchedProviderList>
+            <SchedProvider>
+              <ProviderId>1d441a3cffb444c083a1a9740160c6d1</ProviderId>
+              <ScheduledStart>2027-01-17T12:00:00-07:00</ScheduledStart>
+              <ScheduledEnd>2027-01-18T00:00:00-07:00</ScheduledEnd>
+              <WorkedStart>2027-01-17T12:00:00-07:00</WorkedStart>
+              <WorkedEnd>2027-01-18T00:00:00-07:00</WorkedEnd>
+            </SchedProvider>
+          </SchedProviderList>
+        </SchedShift>
+        <SchedShift>
+          <ShiftId>2980f0966b034ca8abd6a824015d3230</ShiftId>
+          <SchedProviderList>
+            <SchedProvider>
+              <ProviderId>11890dc7746c4e48a783b38a0159e1a3</ProviderId>
+              <ScheduledStart>2027-01-17T15:00:00-07:00</ScheduledStart>
+              <ScheduledEnd>2027-01-17T23:00:00-07:00</ScheduledEnd>
+              <WorkedStart>2027-01-17T15:00:00-07:00</WorkedStart>
+              <WorkedEnd>2027-01-17T23:00:00-07:00</WorkedEnd>
+            </SchedProvider>
+          </SchedProviderList>
+        </SchedShift>
+        <SchedShift>
+          <ShiftId>77cfcf3c76c34942bc2ba824015d5876</ShiftId>
+          <SchedProviderList>
+            <SchedProvider>
+              <ProviderId>a73fa1668e934f1fac07ff7b3464706f</ProviderId>
+              <ScheduledStart>2027-01-17T23:00:00-07:00</ScheduledStart>
+              <ScheduledEnd>2027-01-18T07:00:00-07:00</ScheduledEnd>
+              <WorkedStart>2027-01-17T23:00:00-07:00</WorkedStart>
+              <WorkedEnd>2027-01-18T07:00:00-07:00</WorkedEnd>
+            </SchedProvider>
+          </SchedProviderList>
+        </SchedShift>
+      </SchedShiftList>
+    </Day>
+    <Day>
+      <DayNumber>18</DayNumber>
+      <DayDate>2027-01-18</DayDate>
+      <HolidayName></HolidayName>
+      <Comment></Comment>
+      <SchedShiftList>
+        <SchedShift>
+          <ShiftId>59820dc1b98e4f83a7e1a824015ccc89</ShiftId>
+          <SchedProviderList>
+            <SchedProvider>
+              <ProviderId>a7cf6c02837d4fb984e97bdaf3a0cdc9</ProviderId>
+              <ScheduledStart>2027-01-18T07:00:00-07:00</ScheduledStart>
+              <ScheduledEnd>2027-01-18T15:00:00-07:00</ScheduledEnd>
+              <WorkedStart>2027-01-18T07:00:00-07:00</WorkedStart>
+              <WorkedEnd>2027-01-18T15:00:00-07:00</WorkedEnd>
+            </SchedProvider>
+          </SchedProviderList>
+        </SchedShift>
+        <SchedShift>
+          <ShiftId>718a8e2b87df48d0bbe8a824015d02ca</ShiftId>
+          <SchedProviderList>
+            <SchedProvider>
+              <ProviderId>acf91725e5ed4744b5c1a32ddf122bc0</ProviderId>
+              <ScheduledStart>2027-01-18T12:00:00-07:00</ScheduledStart>
+              <ScheduledEnd>2027-01-19T00:00:00-07:00</ScheduledEnd>
+              <WorkedStart>2027-01-18T12:00:00-07:00</WorkedStart>
+              <WorkedEnd>2027-01-19T00:00:00-07:00</WorkedEnd>
+            </SchedProvider>
+          </SchedProviderList>
+        </SchedShift>
+        <SchedShift>
+          <ShiftId>2980f0966b034ca8abd6a824015d3230</ShiftId>
+          <SchedProviderList>
+            <SchedProvider>
+              <ProviderId>9c9189bf89964049ad0394d92dbb53a9</ProviderId>
+              <ScheduledStart>2027-01-18T15:00:00-07:00</ScheduledStart>
+              <ScheduledEnd>2027-01-18T23:00:00-07:00</ScheduledEnd>
+              <WorkedStart>2027-01-18T15:00:00-07:00</WorkedStart>
+              <WorkedEnd>2027-01-18T23:00:00-07:00</WorkedEnd>
+            </SchedProvider>
+          </SchedProviderList>
+        </SchedShift>
+        <SchedShift>
+          <ShiftId>77cfcf3c76c34942bc2ba824015d5876</ShiftId>
+          <SchedProviderList>
+            <SchedProvider>
+              <ProviderId>acdc857e6a36438f8307040968fefeef</ProviderId>
+              <ScheduledStart>2027-01-18T23:00:00-07:00</ScheduledStart>
+              <ScheduledEnd>2027-01-19T07:00:00-07:00</ScheduledEnd>
+              <WorkedStart>2027-01-18T23:00:00-07:00</WorkedStart>
+              <WorkedEnd>2027-01-19T07:00:00-07:00</WorkedEnd>
+            </SchedProvider>
+          </SchedProviderList>
+        </SchedShift>
+      </SchedShiftList>
+    </Day>
+    <Day>
+      <DayNumber>19</DayNumber>
+      <DayDate>2027-01-19</DayDate>
+      <HolidayName></HolidayName>
+      <Comment></Comment>
+      <SchedShiftList>
+        <SchedShift>
+          <ShiftId>59820dc1b98e4f83a7e1a824015ccc89</ShiftId>
+          <SchedProviderList>
+            <SchedProvider>
+              <ProviderId>a7cf6c02837d4fb984e97bdaf3a0cdc9</ProviderId>
+              <ScheduledStart>2027-01-19T07:00:00-07:00</ScheduledStart>
+              <ScheduledEnd>2027-01-19T15:00:00-07:00</ScheduledEnd>
+              <WorkedStart>2027-01-19T07:00:00-07:00</WorkedStart>
+              <WorkedEnd>2027-01-19T15:00:00-07:00</WorkedEnd>
+            </SchedProvider>
+          </SchedProviderList>
+        </SchedShift>
+        <SchedShift>
+          <ShiftId>718a8e2b87df48d0bbe8a824015d02ca</ShiftId>
+          <SchedProviderList>
+            <SchedProvider>
+              <ProviderId>862762dbfe33491399347dfd54ff18d2</ProviderId>
+              <ScheduledStart>2027-01-19T12:00:00-07:00</ScheduledStart>
+              <ScheduledEnd>2027-01-20T00:00:00-07:00</ScheduledEnd>
+              <WorkedStart>2027-01-19T12:00:00-07:00</WorkedStart>
+              <WorkedEnd>2027-01-20T00:00:00-07:00</WorkedEnd>
+            </SchedProvider>
+          </SchedProviderList>
+        </SchedShift>
+        <SchedShift>
+          <ShiftId>2980f0966b034ca8abd6a824015d3230</ShiftId>
+          <SchedProviderList>
+            <SchedProvider>
+              <ProviderId>69a56c750d8a4c55b3d54877d022bac2</ProviderId>
+              <ScheduledStart>2027-01-19T15:00:00-07:00</ScheduledStart>
+              <ScheduledEnd>2027-01-19T23:00:00-07:00</ScheduledEnd>
+              <WorkedStart>2027-01-19T15:00:00-07:00</WorkedStart>
+              <WorkedEnd>2027-01-19T23:00:00-07:00</WorkedEnd>
+            </SchedProvider>
+          </SchedProviderList>
+        </SchedShift>
+        <SchedShift>
+          <ShiftId>77cfcf3c76c34942bc2ba824015d5876</ShiftId>
+          <SchedProviderList>
+            <SchedProvider>
+              <ProviderId>acdc857e6a36438f8307040968fefeef</ProviderId>
+              <ScheduledStart>2027-01-19T23:00:00-07:00</ScheduledStart>
+              <ScheduledEnd>2027-01-20T07:00:00-07:00</ScheduledEnd>
+              <WorkedStart>2027-01-19T23:00:00-07:00</WorkedStart>
+              <WorkedEnd>2027-01-20T07:00:00-07:00</WorkedEnd>
+            </SchedProvider>
+          </SchedProviderList>
+        </SchedShift>
+      </SchedShiftList>
+    </Day>
+    <Day>
+      <DayNumber>20</DayNumber>
+      <DayDate>2027-01-20</DayDate>
+      <HolidayName></HolidayName>
+      <Comment></Comment>
+      <SchedShiftList>
+        <SchedShift>
+          <ShiftId>59820dc1b98e4f83a7e1a824015ccc89</ShiftId>
+          <SchedProviderList>
+            <SchedProvider>
+              <ProviderId>a7cf6c02837d4fb984e97bdaf3a0cdc9</ProviderId>
+              <ScheduledStart>2027-01-20T07:00:00-07:00</ScheduledStart>
+              <ScheduledEnd>2027-01-20T15:00:00-07:00</ScheduledEnd>
+              <WorkedStart>2027-01-20T07:00:00-07:00</WorkedStart>
+              <WorkedEnd>2027-01-20T15:00:00-07:00</WorkedEnd>
+            </SchedProvider>
+          </SchedProviderList>
+        </SchedShift>
+        <SchedShift>
+          <ShiftId>718a8e2b87df48d0bbe8a824015d02ca</ShiftId>
+          <SchedProviderList>
+            <SchedProvider>
+              <ProviderId>69a56c750d8a4c55b3d54877d022bac2</ProviderId>
+              <ScheduledStart>2027-01-20T12:00:00-07:00</ScheduledStart>
+              <ScheduledEnd>2027-01-21T00:00:00-07:00</ScheduledEnd>
+              <WorkedStart>2027-01-20T12:00:00-07:00</WorkedStart>
+              <WorkedEnd>2027-01-21T00:00:00-07:00</WorkedEnd>
+            </SchedProvider>
+          </SchedProviderList>
+        </SchedShift>
+        <SchedShift>
+          <ShiftId>2980f0966b034ca8abd6a824015d3230</ShiftId>
+          <SchedProviderList>
+            <SchedProvider>
+              <ProviderId>bfe1d627e80b4e679785e3c0cfe040c9</ProviderId>
+              <ScheduledStart>2027-01-20T15:00:00-07:00</ScheduledStart>
+              <ScheduledEnd>2027-01-20T23:00:00-07:00</ScheduledEnd>
+              <WorkedStart>2027-01-20T15:00:00-07:00</WorkedStart>
+              <WorkedEnd>2027-01-20T23:00:00-07:00</WorkedEnd>
+            </SchedProvider>
+          </SchedProviderList>
+        </SchedShift>
+        <SchedShift>
+          <ShiftId>77cfcf3c76c34942bc2ba824015d5876</ShiftId>
+          <SchedProviderList>
+            <SchedProvider>
+              <ProviderId>acdc857e6a36438f8307040968fefeef</ProviderId>
+              <ScheduledStart>2027-01-20T23:00:00-07:00</ScheduledStart>
+              <ScheduledEnd>2027-01-21T07:00:00-07:00</ScheduledEnd>
+              <WorkedStart>2027-01-20T23:00:00-07:00</WorkedStart>
+              <WorkedEnd>2027-01-21T07:00:00-07:00</WorkedEnd>
+            </SchedProvider>
+          </SchedProviderList>
+        </SchedShift>
+      </SchedShiftList>
+    </Day>
+    <Day>
+      <DayNumber>21</DayNumber>
+      <DayDate>2027-01-21</DayDate>
+      <HolidayName></HolidayName>
+      <Comment></Comment>
+      <SchedShiftList>
+        <SchedShift>
+          <ShiftId>59820dc1b98e4f83a7e1a824015ccc89</ShiftId>
+          <SchedProviderList>
+            <SchedProvider>
+              <ProviderId>acf91725e5ed4744b5c1a32ddf122bc0</ProviderId>
+              <ScheduledStart>2027-01-21T07:00:00-07:00</ScheduledStart>
+              <ScheduledEnd>2027-01-21T15:00:00-07:00</ScheduledEnd>
+              <WorkedStart>2027-01-21T07:00:00-07:00</WorkedStart>
+              <WorkedEnd>2027-01-21T15:00:00-07:00</WorkedEnd>
+            </SchedProvider>
+          </SchedProviderList>
+        </SchedShift>
+        <SchedShift>
+          <ShiftId>718a8e2b87df48d0bbe8a824015d02ca</ShiftId>
+          <SchedProviderList>
+            <SchedProvider>
+              <ProviderId>e2a9ae0e84b44bd39569b38a0158fd44</ProviderId>
+              <ScheduledStart>2027-01-21T12:00:00-07:00</ScheduledStart>
+              <ScheduledEnd>2027-01-22T00:00:00-07:00</ScheduledEnd>
+              <WorkedStart>2027-01-21T12:00:00-07:00</WorkedStart>
+              <WorkedEnd>2027-01-22T00:00:00-07:00</WorkedEnd>
+            </SchedProvider>
+          </SchedProviderList>
+        </SchedShift>
+        <SchedShift>
+          <ShiftId>2980f0966b034ca8abd6a824015d3230</ShiftId>
+          <SchedProviderList>
+            <SchedProvider>
+              <ProviderId>862762dbfe33491399347dfd54ff18d2</ProviderId>
+              <ScheduledStart>2027-01-21T15:00:00-07:00</ScheduledStart>
+              <ScheduledEnd>2027-01-21T23:00:00-07:00</ScheduledEnd>
+              <WorkedStart>2027-01-21T15:00:00-07:00</WorkedStart>
+              <WorkedEnd>2027-01-21T23:00:00-07:00</WorkedEnd>
+            </SchedProvider>
+          </SchedProviderList>
+        </SchedShift>
+        <SchedShift>
+          <ShiftId>77cfcf3c76c34942bc2ba824015d5876</ShiftId>
+          <SchedProviderList>
+            <SchedProvider>
+              <ProviderId>c58536932f874be6896aa2128b190916</ProviderId>
+              <ScheduledStart>2027-01-21T23:00:00-07:00</ScheduledStart>
+              <ScheduledEnd>2027-01-22T07:00:00-07:00</ScheduledEnd>
+              <WorkedStart>2027-01-21T23:00:00-07:00</WorkedStart>
+              <WorkedEnd>2027-01-22T07:00:00-07:00</WorkedEnd>
+            </SchedProvider>
+          </SchedProviderList>
+        </SchedShift>
+      </SchedShiftList>
+    </Day>
+    <Day>
+      <DayNumber>22</DayNumber>
+      <DayDate>2027-01-22</DayDate>
+      <HolidayName></HolidayName>
+      <Comment></Comment>
+      <SchedShiftList>
+        <SchedShift>
+          <ShiftId>59820dc1b98e4f83a7e1a824015ccc89</ShiftId>
+          <SchedProviderList>
+            <SchedProvider>
+              <ProviderId>fb56956283964b11a35db19500bfd979</ProviderId>
+              <ScheduledStart>2027-01-22T07:00:00-07:00</ScheduledStart>
+              <ScheduledEnd>2027-01-22T15:00:00-07:00</ScheduledEnd>
+              <WorkedStart>2027-01-22T07:00:00-07:00</WorkedStart>
+              <WorkedEnd>2027-01-22T15:00:00-07:00</WorkedEnd>
+            </SchedProvider>
+          </SchedProviderList>
+        </SchedShift>
+        <SchedShift>
+          <ShiftId>718a8e2b87df48d0bbe8a824015d02ca</ShiftId>
+          <SchedProviderList>
+            <SchedProvider>
+              <ProviderId>1d441a3cffb444c083a1a9740160c6d1</ProviderId>
+              <ScheduledStart>2027-01-22T12:00:00-07:00</ScheduledStart>
+              <ScheduledEnd>2027-01-23T00:00:00-07:00</ScheduledEnd>
+              <WorkedStart>2027-01-22T12:00:00-07:00</WorkedStart>
+              <WorkedEnd>2027-01-23T00:00:00-07:00</WorkedEnd>
+            </SchedProvider>
+          </SchedProviderList>
+        </SchedShift>
+        <SchedShift>
+          <ShiftId>2980f0966b034ca8abd6a824015d3230</ShiftId>
+          <SchedProviderList>
+            <SchedProvider>
+              <ProviderId>862762dbfe33491399347dfd54ff18d2</ProviderId>
+              <ScheduledStart>2027-01-22T15:00:00-07:00</ScheduledStart>
+              <ScheduledEnd>2027-01-22T23:00:00-07:00</ScheduledEnd>
+              <WorkedStart>2027-01-22T15:00:00-07:00</WorkedStart>
+              <WorkedEnd>2027-01-22T23:00:00-07:00</WorkedEnd>
+            </SchedProvider>
+          </SchedProviderList>
+        </SchedShift>
+        <SchedShift>
+          <ShiftId>77cfcf3c76c34942bc2ba824015d5876</ShiftId>
+          <SchedProviderList>
+            <SchedProvider>
+              <ProviderId>5e8549c694c84e64bd9bb19500bf6b3a</ProviderId>
+              <ScheduledStart>2027-01-22T23:00:00-07:00</ScheduledStart>
+              <ScheduledEnd>2027-01-23T07:00:00-07:00</ScheduledEnd>
+              <WorkedStart>2027-01-22T23:00:00-07:00</WorkedStart>
+              <WorkedEnd>2027-01-23T07:00:00-07:00</WorkedEnd>
+            </SchedProvider>
+          </SchedProviderList>
+        </SchedShift>
+      </SchedShiftList>
+    </Day>
+    <Day>
+      <DayNumber>23</DayNumber>
+      <DayDate>2027-01-23</DayDate>
+      <HolidayName></HolidayName>
+      <Comment></Comment>
+      <SchedShiftList>
+        <SchedShift>
+          <ShiftId>59820dc1b98e4f83a7e1a824015ccc89</ShiftId>
+          <SchedProviderList>
+            <SchedProvider>
+              <ProviderId>69a56c750d8a4c55b3d54877d022bac2</ProviderId>
+              <ScheduledStart>2027-01-23T07:00:00-07:00</ScheduledStart>
+              <ScheduledEnd>2027-01-23T15:00:00-07:00</ScheduledEnd>
+              <WorkedStart>2027-01-23T07:00:00-07:00</WorkedStart>
+              <WorkedEnd>2027-01-23T15:00:00-07:00</WorkedEnd>
+            </SchedProvider>
+          </SchedProviderList>
+        </SchedShift>
+        <SchedShift>
+          <ShiftId>718a8e2b87df48d0bbe8a824015d02ca</ShiftId>
+          <SchedProviderList>
+            <SchedProvider>
+              <ProviderId>878961abf3b24a7bb1d3e773c1ae322f</ProviderId>
+              <ScheduledStart>2027-01-23T12:00:00-07:00</ScheduledStart>
+              <ScheduledEnd>2027-01-24T00:00:00-07:00</ScheduledEnd>
+              <WorkedStart>2027-01-23T12:00:00-07:00</WorkedStart>
+              <WorkedEnd>2027-01-24T00:00:00-07:00</WorkedEnd>
+            </SchedProvider>
+          </SchedProviderList>
+        </SchedShift>
+        <SchedShift>
+          <ShiftId>2980f0966b034ca8abd6a824015d3230</ShiftId>
+          <SchedProviderList>
+            <SchedProvider>
+              <ProviderId>862762dbfe33491399347dfd54ff18d2</ProviderId>
+              <ScheduledStart>2027-01-23T15:00:00-07:00</ScheduledStart>
+              <ScheduledEnd>2027-01-23T23:00:00-07:00</ScheduledEnd>
+              <WorkedStart>2027-01-23T15:00:00-07:00</WorkedStart>
+              <WorkedEnd>2027-01-23T23:00:00-07:00</WorkedEnd>
+            </SchedProvider>
+          </SchedProviderList>
+        </SchedShift>
+        <SchedShift>
+          <ShiftId>77cfcf3c76c34942bc2ba824015d5876</ShiftId>
+          <SchedProviderList>
+            <SchedProvider>
+              <ProviderId>fb56956283964b11a35db19500bfd979</ProviderId>
+              <ScheduledStart>2027-01-23T23:00:00-07:00</ScheduledStart>
+              <ScheduledEnd>2027-01-24T07:00:00-07:00</ScheduledEnd>
+              <WorkedStart>2027-01-23T23:00:00-07:00</WorkedStart>
+              <WorkedEnd>2027-01-24T07:00:00-07:00</WorkedEnd>
+            </SchedProvider>
+          </SchedProviderList>
+        </SchedShift>
+      </SchedShiftList>
+    </Day>
+    <Day>
+      <DayNumber>24</DayNumber>
+      <DayDate>2027-01-24</DayDate>
+      <HolidayName></HolidayName>
+      <Comment></Comment>
+      <SchedShiftList>
+        <SchedShift>
+          <ShiftId>59820dc1b98e4f83a7e1a824015ccc89</ShiftId>
+          <SchedProviderList>
+            <SchedProvider>
+              <ProviderId>df126a9a62d6418e8229a65a74c5a201</ProviderId>
+              <ScheduledStart>2027-01-24T07:00:00-07:00</ScheduledStart>
+              <ScheduledEnd>2027-01-24T15:00:00-07:00</ScheduledEnd>
+              <WorkedStart>2027-01-24T07:00:00-07:00</WorkedStart>
+              <WorkedEnd>2027-01-24T15:00:00-07:00</WorkedEnd>
+            </SchedProvider>
+          </SchedProviderList>
+        </SchedShift>
+        <SchedShift>
+          <ShiftId>718a8e2b87df48d0bbe8a824015d02ca</ShiftId>
+          <SchedProviderList>
+            <SchedProvider>
+              <ProviderId>bfe1d627e80b4e679785e3c0cfe040c9</ProviderId>
+              <ScheduledStart>2027-01-24T12:00:00-07:00</ScheduledStart>
+              <ScheduledEnd>2027-01-25T00:00:00-07:00</ScheduledEnd>
+              <WorkedStart>2027-01-24T12:00:00-07:00</WorkedStart>
+              <WorkedEnd>2027-01-25T00:00:00-07:00</WorkedEnd>
+            </SchedProvider>
+          </SchedProviderList>
+        </SchedShift>
+        <SchedShift>
+          <ShiftId>2980f0966b034ca8abd6a824015d3230</ShiftId>
+          <SchedProviderList>
+            <SchedProvider>
+              <ProviderId>15eb6bf6b49e4d3dbc72994d4817efe3</ProviderId>
+              <ScheduledStart>2027-01-24T15:00:00-07:00</ScheduledStart>
+              <ScheduledEnd>2027-01-24T23:00:00-07:00</ScheduledEnd>
+              <WorkedStart>2027-01-24T15:00:00-07:00</WorkedStart>
+              <WorkedEnd>2027-01-24T23:00:00-07:00</WorkedEnd>
+            </SchedProvider>
+          </SchedProviderList>
+        </SchedShift>
+        <SchedShift>
+          <ShiftId>77cfcf3c76c34942bc2ba824015d5876</ShiftId>
+          <SchedProviderList>
+            <SchedProvider>
+              <ProviderId>acb6fcca2a0f45e4b27659948c4e300a</ProviderId>
+              <ScheduledStart>2027-01-24T23:00:00-07:00</ScheduledStart>
+              <ScheduledEnd>2027-01-25T07:00:00-07:00</ScheduledEnd>
+              <WorkedStart>2027-01-24T23:00:00-07:00</WorkedStart>
+              <WorkedEnd>2027-01-25T07:00:00-07:00</WorkedEnd>
+            </SchedProvider>
+          </SchedProviderList>
+        </SchedShift>
+      </SchedShiftList>
+    </Day>
+    <Day>
+      <DayNumber>25</DayNumber>
+      <DayDate>2027-01-25</DayDate>
+      <HolidayName></HolidayName>
+      <Comment></Comment>
+      <SchedShiftList>
+        <SchedShift>
+          <ShiftId>59820dc1b98e4f83a7e1a824015ccc89</ShiftId>
+          <SchedProviderList>
+            <SchedProvider>
+              <ProviderId>df126a9a62d6418e8229a65a74c5a201</ProviderId>
+              <ScheduledStart>2027-01-25T07:00:00-07:00</ScheduledStart>
+              <ScheduledEnd>2027-01-25T15:00:00-07:00</ScheduledEnd>
+              <WorkedStart>2027-01-25T07:00:00-07:00</WorkedStart>
+              <WorkedEnd>2027-01-25T15:00:00-07:00</WorkedEnd>
+            </SchedProvider>
+          </SchedProviderList>
+        </SchedShift>
+        <SchedShift>
+          <ShiftId>718a8e2b87df48d0bbe8a824015d02ca</ShiftId>
+          <SchedProviderList>
+            <SchedProvider>
+              <ProviderId>acf91725e5ed4744b5c1a32ddf122bc0</ProviderId>
+              <ScheduledStart>2027-01-25T12:00:00-07:00</ScheduledStart>
+              <ScheduledEnd>2027-01-26T00:00:00-07:00</ScheduledEnd>
+              <WorkedStart>2027-01-25T12:00:00-07:00</WorkedStart>
+              <WorkedEnd>2027-01-26T00:00:00-07:00</WorkedEnd>
             </SchedProvider>
           </SchedProviderList>
         </SchedShift>
@@ -1591,1044 +2521,22 @@
           <SchedProviderList>
             <SchedProvider>
               <ProviderId>5dcfdc81f2d04a25be1be5a928259b29</ProviderId>
-              <ScheduledStart>2026-12-08T15:00:00-07:00</ScheduledStart>
-              <ScheduledEnd>2026-12-08T23:00:00-07:00</ScheduledEnd>
-              <WorkedStart>2026-12-08T15:00:00-07:00</WorkedStart>
-              <WorkedEnd>2026-12-08T23:00:00-07:00</WorkedEnd>
+              <ScheduledStart>2027-01-25T15:00:00-07:00</ScheduledStart>
+              <ScheduledEnd>2027-01-25T23:00:00-07:00</ScheduledEnd>
+              <WorkedStart>2027-01-25T15:00:00-07:00</WorkedStart>
+              <WorkedEnd>2027-01-25T23:00:00-07:00</WorkedEnd>
             </SchedProvider>
           </SchedProviderList>
         </SchedShift>
         <SchedShift>
           <ShiftId>77cfcf3c76c34942bc2ba824015d5876</ShiftId>
-          <SchedProviderList>
-            <SchedProvider>
-              <ProviderId>6b479240b5024bcdab1cd9544a02a69d</ProviderId>
-              <ScheduledStart>2026-12-08T23:00:00-07:00</ScheduledStart>
-              <ScheduledEnd>2026-12-09T07:00:00-07:00</ScheduledEnd>
-              <WorkedStart>2026-12-08T23:00:00-07:00</WorkedStart>
-              <WorkedEnd>2026-12-09T07:00:00-07:00</WorkedEnd>
-            </SchedProvider>
-          </SchedProviderList>
-        </SchedShift>
-      </SchedShiftList>
-    </Day>
-    <Day>
-      <DayNumber>9</DayNumber>
-      <DayDate>2026-12-09</DayDate>
-      <HolidayName></HolidayName>
-      <Comment></Comment>
-      <SchedShiftList>
-        <SchedShift>
-          <ShiftId>59820dc1b98e4f83a7e1a824015ccc89</ShiftId>
-          <SchedProviderList>
-            <SchedProvider>
-              <ProviderId>862762dbfe33491399347dfd54ff18d2</ProviderId>
-              <ScheduledStart>2026-12-09T07:00:00-07:00</ScheduledStart>
-              <ScheduledEnd>2026-12-09T15:00:00-07:00</ScheduledEnd>
-              <WorkedStart>2026-12-09T07:00:00-07:00</WorkedStart>
-              <WorkedEnd>2026-12-09T15:00:00-07:00</WorkedEnd>
-            </SchedProvider>
-          </SchedProviderList>
-        </SchedShift>
-        <SchedShift>
-          <ShiftId>718a8e2b87df48d0bbe8a824015d02ca</ShiftId>
-          <SchedProviderList>
-            <SchedProvider>
-              <ProviderId>5e8549c694c84e64bd9bb19500bf6b3a</ProviderId>
-              <ScheduledStart>2026-12-09T12:00:00-07:00</ScheduledStart>
-              <ScheduledEnd>2026-12-10T00:00:00-07:00</ScheduledEnd>
-              <WorkedStart>2026-12-09T12:00:00-07:00</WorkedStart>
-              <WorkedEnd>2026-12-10T00:00:00-07:00</WorkedEnd>
-            </SchedProvider>
-          </SchedProviderList>
-        </SchedShift>
-        <SchedShift>
-          <ShiftId>2980f0966b034ca8abd6a824015d3230</ShiftId>
-          <SchedProviderList>
-            <SchedProvider>
-              <ProviderId>cda2beca98f34d0a83cb50c46df9277f</ProviderId>
-              <ScheduledStart>2026-12-09T15:00:00-07:00</ScheduledStart>
-              <ScheduledEnd>2026-12-09T23:00:00-07:00</ScheduledEnd>
-              <WorkedStart>2026-12-09T15:00:00-07:00</WorkedStart>
-              <WorkedEnd>2026-12-09T23:00:00-07:00</WorkedEnd>
-            </SchedProvider>
-          </SchedProviderList>
-        </SchedShift>
-        <SchedShift>
-          <ShiftId>77cfcf3c76c34942bc2ba824015d5876</ShiftId>
-          <SchedProviderList>
-            <SchedProvider>
-              <ProviderId>878961abf3b24a7bb1d3e773c1ae322f</ProviderId>
-              <ScheduledStart>2026-12-09T23:00:00-07:00</ScheduledStart>
-              <ScheduledEnd>2026-12-10T07:00:00-07:00</ScheduledEnd>
-              <WorkedStart>2026-12-09T23:00:00-07:00</WorkedStart>
-              <WorkedEnd>2026-12-10T07:00:00-07:00</WorkedEnd>
-            </SchedProvider>
-          </SchedProviderList>
-        </SchedShift>
-      </SchedShiftList>
-    </Day>
-    <Day>
-      <DayNumber>10</DayNumber>
-      <DayDate>2026-12-10</DayDate>
-      <HolidayName></HolidayName>
-      <Comment></Comment>
-      <SchedShiftList>
-        <SchedShift>
-          <ShiftId>59820dc1b98e4f83a7e1a824015ccc89</ShiftId>
-          <SchedProviderList>
-            <SchedProvider>
-              <ProviderId>cda2beca98f34d0a83cb50c46df9277f</ProviderId>
-              <ScheduledStart>2026-12-10T07:00:00-07:00</ScheduledStart>
-              <ScheduledEnd>2026-12-10T15:00:00-07:00</ScheduledEnd>
-              <WorkedStart>2026-12-10T07:00:00-07:00</WorkedStart>
-              <WorkedEnd>2026-12-10T15:00:00-07:00</WorkedEnd>
-            </SchedProvider>
-          </SchedProviderList>
-        </SchedShift>
-        <SchedShift>
-          <ShiftId>718a8e2b87df48d0bbe8a824015d02ca</ShiftId>
-          <SchedProviderList>
-            <SchedProvider>
-              <ProviderId>df126a9a62d6418e8229a65a74c5a201</ProviderId>
-              <ScheduledStart>2026-12-10T12:00:00-07:00</ScheduledStart>
-              <ScheduledEnd>2026-12-11T00:00:00-07:00</ScheduledEnd>
-              <WorkedStart>2026-12-10T12:00:00-07:00</WorkedStart>
-              <WorkedEnd>2026-12-11T00:00:00-07:00</WorkedEnd>
-            </SchedProvider>
-          </SchedProviderList>
-        </SchedShift>
-        <SchedShift>
-          <ShiftId>2980f0966b034ca8abd6a824015d3230</ShiftId>
-          <SchedProviderList>
-            <SchedProvider>
-              <ProviderId>69a56c750d8a4c55b3d54877d022bac2</ProviderId>
-              <ScheduledStart>2026-12-10T15:00:00-07:00</ScheduledStart>
-              <ScheduledEnd>2026-12-10T18:00:00-07:00</ScheduledEnd>
-              <WorkedStart>2026-12-10T15:00:00-07:00</WorkedStart>
-              <WorkedEnd>2026-12-10T18:00:00-07:00</WorkedEnd>
-            </SchedProvider>
-            <SchedProvider>
-              <ProviderId>e586b25fbe404794ad24b3ae0064c372</ProviderId>
-              <ScheduledStart>2026-12-10T18:00:00-07:00</ScheduledStart>
-              <ScheduledEnd>2026-12-10T23:00:00-07:00</ScheduledEnd>
-              <WorkedStart>2026-12-10T18:00:00-07:00</WorkedStart>
-              <WorkedEnd>2026-12-10T23:00:00-07:00</WorkedEnd>
-            </SchedProvider>
-          </SchedProviderList>
-        </SchedShift>
-        <SchedShift>
-          <ShiftId>77cfcf3c76c34942bc2ba824015d5876</ShiftId>
-          <SchedProviderList>
-            <SchedProvider>
-              <ProviderId>878961abf3b24a7bb1d3e773c1ae322f</ProviderId>
-              <ScheduledStart>2026-12-10T23:00:00-07:00</ScheduledStart>
-              <ScheduledEnd>2026-12-11T07:00:00-07:00</ScheduledEnd>
-              <WorkedStart>2026-12-10T23:00:00-07:00</WorkedStart>
-              <WorkedEnd>2026-12-11T07:00:00-07:00</WorkedEnd>
-            </SchedProvider>
-          </SchedProviderList>
-        </SchedShift>
-      </SchedShiftList>
-    </Day>
-    <Day>
-      <DayNumber>11</DayNumber>
-      <DayDate>2026-12-11</DayDate>
-      <HolidayName></HolidayName>
-      <Comment></Comment>
-      <SchedShiftList>
-        <SchedShift>
-          <ShiftId>59820dc1b98e4f83a7e1a824015ccc89</ShiftId>
-          <SchedProviderList>
-            <SchedProvider>
-              <ProviderId>69a56c750d8a4c55b3d54877d022bac2</ProviderId>
-              <ScheduledStart>2026-12-11T07:00:00-07:00</ScheduledStart>
-              <ScheduledEnd>2026-12-11T11:15:00-07:00</ScheduledEnd>
-              <WorkedStart>2026-12-11T07:00:00-07:00</WorkedStart>
-              <WorkedEnd>2026-12-11T11:15:00-07:00</WorkedEnd>
-            </SchedProvider>
-            <SchedProvider>
-              <ProviderId>c58536932f874be6896aa2128b190916</ProviderId>
-              <ScheduledStart>2026-12-11T11:15:00-07:00</ScheduledStart>
-              <ScheduledEnd>2026-12-11T12:15:00-07:00</ScheduledEnd>
-              <WorkedStart>2026-12-11T11:15:00-07:00</WorkedStart>
-              <WorkedEnd>2026-12-11T12:15:00-07:00</WorkedEnd>
-            </SchedProvider>
-            <SchedProvider>
-              <ProviderId>69a56c750d8a4c55b3d54877d022bac2</ProviderId>
-              <ScheduledStart>2026-12-11T12:15:00-07:00</ScheduledStart>
-              <ScheduledEnd>2026-12-11T15:00:00-07:00</ScheduledEnd>
-              <WorkedStart>2026-12-11T12:15:00-07:00</WorkedStart>
-              <WorkedEnd>2026-12-11T15:00:00-07:00</WorkedEnd>
-            </SchedProvider>
-          </SchedProviderList>
-        </SchedShift>
-        <SchedShift>
-          <ShiftId>718a8e2b87df48d0bbe8a824015d02ca</ShiftId>
-          <SchedProviderList>
-            <SchedProvider>
-              <ProviderId>acf91725e5ed4744b5c1a32ddf122bc0</ProviderId>
-              <ScheduledStart>2026-12-11T12:00:00-07:00</ScheduledStart>
-              <ScheduledEnd>2026-12-12T00:00:00-07:00</ScheduledEnd>
-              <WorkedStart>2026-12-11T12:00:00-07:00</WorkedStart>
-              <WorkedEnd>2026-12-12T00:00:00-07:00</WorkedEnd>
-            </SchedProvider>
-          </SchedProviderList>
-        </SchedShift>
-        <SchedShift>
-          <ShiftId>2980f0966b034ca8abd6a824015d3230</ShiftId>
-          <SchedProviderList>
-            <SchedProvider>
-              <ProviderId>64cdb51801324fe89aa0663d0c8ab79f</ProviderId>
-              <ScheduledStart>2026-12-11T15:00:00-07:00</ScheduledStart>
-              <ScheduledEnd>2026-12-11T21:00:00-07:00</ScheduledEnd>
-              <WorkedStart>2026-12-11T15:00:00-07:00</WorkedStart>
-              <WorkedEnd>2026-12-11T21:00:00-07:00</WorkedEnd>
-            </SchedProvider>
-            <SchedProvider>
-              <ProviderId>bfe1d627e80b4e679785e3c0cfe040c9</ProviderId>
-              <ScheduledStart>2026-12-11T21:00:00-07:00</ScheduledStart>
-              <ScheduledEnd>2026-12-11T23:00:00-07:00</ScheduledEnd>
-              <WorkedStart>2026-12-11T21:00:00-07:00</WorkedStart>
-              <WorkedEnd>2026-12-11T23:00:00-07:00</WorkedEnd>
-            </SchedProvider>
-          </SchedProviderList>
-        </SchedShift>
-        <SchedShift>
-          <ShiftId>77cfcf3c76c34942bc2ba824015d5876</ShiftId>
-          <SchedProviderList>
-            <SchedProvider>
-              <ProviderId>a144fc52605e43949300988c67b79dcc</ProviderId>
-              <ScheduledStart>2026-12-11T23:00:00-07:00</ScheduledStart>
-              <ScheduledEnd>2026-12-12T07:00:00-07:00</ScheduledEnd>
-              <WorkedStart>2026-12-11T23:00:00-07:00</WorkedStart>
-              <WorkedEnd>2026-12-12T07:00:00-07:00</WorkedEnd>
-            </SchedProvider>
-          </SchedProviderList>
-        </SchedShift>
-      </SchedShiftList>
-    </Day>
-    <Day>
-      <DayNumber>12</DayNumber>
-      <DayDate>2026-12-12</DayDate>
-      <HolidayName></HolidayName>
-      <Comment></Comment>
-      <SchedShiftList>
-        <SchedShift>
-          <ShiftId>59820dc1b98e4f83a7e1a824015ccc89</ShiftId>
-          <SchedProviderList>
-            <SchedProvider>
-              <ProviderId>fb56956283964b11a35db19500bfd979</ProviderId>
-              <ScheduledStart>2026-12-12T07:00:00-07:00</ScheduledStart>
-              <ScheduledEnd>2026-12-12T15:00:00-07:00</ScheduledEnd>
-              <WorkedStart>2026-12-12T07:00:00-07:00</WorkedStart>
-              <WorkedEnd>2026-12-12T15:00:00-07:00</WorkedEnd>
-            </SchedProvider>
-          </SchedProviderList>
-        </SchedShift>
-        <SchedShift>
-          <ShiftId>718a8e2b87df48d0bbe8a824015d02ca</ShiftId>
-          <SchedProviderList>
-            <SchedProvider>
-              <ProviderId>11890dc7746c4e48a783b38a0159e1a3</ProviderId>
-              <ScheduledStart>2026-12-12T12:00:00-07:00</ScheduledStart>
-              <ScheduledEnd>2026-12-12T13:30:00-07:00</ScheduledEnd>
-              <WorkedStart>2026-12-12T12:00:00-07:00</WorkedStart>
-              <WorkedEnd>2026-12-12T13:30:00-07:00</WorkedEnd>
-            </SchedProvider>
-            <SchedProvider>
-              <ProviderId>5e8549c694c84e64bd9bb19500bf6b3a</ProviderId>
-              <ScheduledStart>2026-12-12T13:30:00-07:00</ScheduledStart>
-              <ScheduledEnd>2026-12-12T16:00:00-07:00</ScheduledEnd>
-              <WorkedStart>2026-12-12T13:30:00-07:00</WorkedStart>
-              <WorkedEnd>2026-12-12T16:00:00-07:00</WorkedEnd>
-            </SchedProvider>
-            <SchedProvider>
-              <ProviderId>11890dc7746c4e48a783b38a0159e1a3</ProviderId>
-              <ScheduledStart>2026-12-12T16:00:00-07:00</ScheduledStart>
-              <ScheduledEnd>2026-12-13T00:00:00-07:00</ScheduledEnd>
-              <WorkedStart>2026-12-12T16:00:00-07:00</WorkedStart>
-              <WorkedEnd>2026-12-13T00:00:00-07:00</WorkedEnd>
-            </SchedProvider>
-          </SchedProviderList>
-        </SchedShift>
-        <SchedShift>
-          <ShiftId>2980f0966b034ca8abd6a824015d3230</ShiftId>
           <SchedProviderList>
             <SchedProvider>
               <ProviderId>acb6fcca2a0f45e4b27659948c4e300a</ProviderId>
-              <ScheduledStart>2026-12-12T15:00:00-07:00</ScheduledStart>
-              <ScheduledEnd>2026-12-12T23:00:00-07:00</ScheduledEnd>
-              <WorkedStart>2026-12-12T15:00:00-07:00</WorkedStart>
-              <WorkedEnd>2026-12-12T23:00:00-07:00</WorkedEnd>
-            </SchedProvider>
-          </SchedProviderList>
-        </SchedShift>
-        <SchedShift>
-          <ShiftId>77cfcf3c76c34942bc2ba824015d5876</ShiftId>
-          <SchedProviderList>
-            <SchedProvider>
-              <ProviderId>c58536932f874be6896aa2128b190916</ProviderId>
-              <ScheduledStart>2026-12-12T23:00:00-07:00</ScheduledStart>
-              <ScheduledEnd>2026-12-13T07:00:00-07:00</ScheduledEnd>
-              <WorkedStart>2026-12-12T23:00:00-07:00</WorkedStart>
-              <WorkedEnd>2026-12-13T07:00:00-07:00</WorkedEnd>
-            </SchedProvider>
-          </SchedProviderList>
-        </SchedShift>
-      </SchedShiftList>
-    </Day>
-    <Day>
-      <DayNumber>13</DayNumber>
-      <DayDate>2026-12-13</DayDate>
-      <HolidayName></HolidayName>
-      <Comment></Comment>
-      <SchedShiftList>
-        <SchedShift>
-          <ShiftId>59820dc1b98e4f83a7e1a824015ccc89</ShiftId>
-          <SchedProviderList>
-            <SchedProvider>
-              <ProviderId>61ffff5fed0a4548ad48b19500bd07d1</ProviderId>
-              <ScheduledStart>2026-12-13T07:00:00-07:00</ScheduledStart>
-              <ScheduledEnd>2026-12-13T15:00:00-07:00</ScheduledEnd>
-              <WorkedStart>2026-12-13T07:00:00-07:00</WorkedStart>
-              <WorkedEnd>2026-12-13T15:00:00-07:00</WorkedEnd>
-            </SchedProvider>
-          </SchedProviderList>
-        </SchedShift>
-        <SchedShift>
-          <ShiftId>718a8e2b87df48d0bbe8a824015d02ca</ShiftId>
-          <SchedProviderList>
-            <SchedProvider>
-              <ProviderId>acdc857e6a36438f8307040968fefeef</ProviderId>
-              <ScheduledStart>2026-12-13T12:00:00-07:00</ScheduledStart>
-              <ScheduledEnd>2026-12-14T00:00:00-07:00</ScheduledEnd>
-              <WorkedStart>2026-12-13T12:00:00-07:00</WorkedStart>
-              <WorkedEnd>2026-12-14T00:00:00-07:00</WorkedEnd>
-            </SchedProvider>
-          </SchedProviderList>
-        </SchedShift>
-        <SchedShift>
-          <ShiftId>2980f0966b034ca8abd6a824015d3230</ShiftId>
-          <SchedProviderList>
-            <SchedProvider>
-              <ProviderId>6b479240b5024bcdab1cd9544a02a69d</ProviderId>
-              <ScheduledStart>2026-12-13T15:00:00-07:00</ScheduledStart>
-              <ScheduledEnd>2026-12-13T23:00:00-07:00</ScheduledEnd>
-              <WorkedStart>2026-12-13T15:00:00-07:00</WorkedStart>
-              <WorkedEnd>2026-12-13T23:00:00-07:00</WorkedEnd>
-            </SchedProvider>
-          </SchedProviderList>
-        </SchedShift>
-        <SchedShift>
-          <ShiftId>77cfcf3c76c34942bc2ba824015d5876</ShiftId>
-          <SchedProviderList>
-            <SchedProvider>
-              <ProviderId>878961abf3b24a7bb1d3e773c1ae322f</ProviderId>
-              <ScheduledStart>2026-12-13T23:00:00-07:00</ScheduledStart>
-              <ScheduledEnd>2026-12-14T07:00:00-07:00</ScheduledEnd>
-              <WorkedStart>2026-12-13T23:00:00-07:00</WorkedStart>
-              <WorkedEnd>2026-12-14T07:00:00-07:00</WorkedEnd>
-            </SchedProvider>
-          </SchedProviderList>
-        </SchedShift>
-      </SchedShiftList>
-    </Day>
-    <Day>
-      <DayNumber>14</DayNumber>
-      <DayDate>2026-12-14</DayDate>
-      <HolidayName></HolidayName>
-      <Comment></Comment>
-      <SchedShiftList>
-        <SchedShift>
-          <ShiftId>59820dc1b98e4f83a7e1a824015ccc89</ShiftId>
-          <SchedProviderList>
-            <SchedProvider>
-              <ProviderId>acdc857e6a36438f8307040968fefeef</ProviderId>
-              <ScheduledStart>2026-12-14T07:00:00-07:00</ScheduledStart>
-              <ScheduledEnd>2026-12-14T15:00:00-07:00</ScheduledEnd>
-              <WorkedStart>2026-12-14T07:00:00-07:00</WorkedStart>
-              <WorkedEnd>2026-12-14T15:00:00-07:00</WorkedEnd>
-            </SchedProvider>
-          </SchedProviderList>
-        </SchedShift>
-        <SchedShift>
-          <ShiftId>718a8e2b87df48d0bbe8a824015d02ca</ShiftId>
-          <SchedProviderList>
-            <SchedProvider>
-              <ProviderId>862762dbfe33491399347dfd54ff18d2</ProviderId>
-              <ScheduledStart>2026-12-14T12:00:00-07:00</ScheduledStart>
-              <ScheduledEnd>2026-12-15T00:00:00-07:00</ScheduledEnd>
-              <WorkedStart>2026-12-14T12:00:00-07:00</WorkedStart>
-              <WorkedEnd>2026-12-15T00:00:00-07:00</WorkedEnd>
-            </SchedProvider>
-          </SchedProviderList>
-        </SchedShift>
-        <SchedShift>
-          <ShiftId>2980f0966b034ca8abd6a824015d3230</ShiftId>
-          <SchedProviderList>
-            <SchedProvider>
-              <ProviderId>e586b25fbe404794ad24b3ae0064c372</ProviderId>
-              <ScheduledStart>2026-12-14T15:00:00-07:00</ScheduledStart>
-              <ScheduledEnd>2026-12-14T23:00:00-07:00</ScheduledEnd>
-              <WorkedStart>2026-12-14T15:00:00-07:00</WorkedStart>
-              <WorkedEnd>2026-12-14T23:00:00-07:00</WorkedEnd>
-            </SchedProvider>
-          </SchedProviderList>
-        </SchedShift>
-        <SchedShift>
-          <ShiftId>77cfcf3c76c34942bc2ba824015d5876</ShiftId>
-          <SchedProviderList>
-            <SchedProvider>
-              <ProviderId>77d36e6a29fb492e874d579da1b73a26</ProviderId>
-              <ScheduledStart>2026-12-14T23:00:00-07:00</ScheduledStart>
-              <ScheduledEnd>2026-12-15T07:00:00-07:00</ScheduledEnd>
-              <WorkedStart>2026-12-14T23:00:00-07:00</WorkedStart>
-              <WorkedEnd>2026-12-15T07:00:00-07:00</WorkedEnd>
-            </SchedProvider>
-          </SchedProviderList>
-        </SchedShift>
-      </SchedShiftList>
-    </Day>
-    <Day>
-      <DayNumber>15</DayNumber>
-      <DayDate>2026-12-15</DayDate>
-      <HolidayName></HolidayName>
-      <Comment></Comment>
-      <SchedShiftList>
-        <SchedShift>
-          <ShiftId>59820dc1b98e4f83a7e1a824015ccc89</ShiftId>
-          <SchedProviderList>
-            <SchedProvider>
-              <ProviderId>acdc857e6a36438f8307040968fefeef</ProviderId>
-              <ScheduledStart>2026-12-15T07:00:00-07:00</ScheduledStart>
-              <ScheduledEnd>2026-12-15T15:00:00-07:00</ScheduledEnd>
-              <WorkedStart>2026-12-15T07:00:00-07:00</WorkedStart>
-              <WorkedEnd>2026-12-15T15:00:00-07:00</WorkedEnd>
-            </SchedProvider>
-          </SchedProviderList>
-        </SchedShift>
-        <SchedShift>
-          <ShiftId>718a8e2b87df48d0bbe8a824015d02ca</ShiftId>
-          <SchedProviderList>
-            <SchedProvider>
-              <ProviderId>9c9189bf89964049ad0394d92dbb53a9</ProviderId>
-              <ScheduledStart>2026-12-15T12:00:00-07:00</ScheduledStart>
-              <ScheduledEnd>2026-12-16T00:00:00-07:00</ScheduledEnd>
-              <WorkedStart>2026-12-15T12:00:00-07:00</WorkedStart>
-              <WorkedEnd>2026-12-16T00:00:00-07:00</WorkedEnd>
-            </SchedProvider>
-          </SchedProviderList>
-        </SchedShift>
-        <SchedShift>
-          <ShiftId>2980f0966b034ca8abd6a824015d3230</ShiftId>
-          <SchedProviderList>
-            <SchedProvider>
-              <ProviderId>df126a9a62d6418e8229a65a74c5a201</ProviderId>
-              <ScheduledStart>2026-12-15T15:00:00-07:00</ScheduledStart>
-              <ScheduledEnd>2026-12-15T23:00:00-07:00</ScheduledEnd>
-              <WorkedStart>2026-12-15T15:00:00-07:00</WorkedStart>
-              <WorkedEnd>2026-12-15T23:00:00-07:00</WorkedEnd>
-            </SchedProvider>
-          </SchedProviderList>
-        </SchedShift>
-        <SchedShift>
-          <ShiftId>77cfcf3c76c34942bc2ba824015d5876</ShiftId>
-          <SchedProviderList>
-            <SchedProvider>
-              <ProviderId>aa06f4a203fa4bb0bf1fb38a015a9f0c</ProviderId>
-              <ScheduledStart>2026-12-15T23:00:00-07:00</ScheduledStart>
-              <ScheduledEnd>2026-12-16T07:00:00-07:00</ScheduledEnd>
-              <WorkedStart>2026-12-15T23:00:00-07:00</WorkedStart>
-              <WorkedEnd>2026-12-16T07:00:00-07:00</WorkedEnd>
-            </SchedProvider>
-          </SchedProviderList>
-        </SchedShift>
-      </SchedShiftList>
-    </Day>
-    <Day>
-      <DayNumber>16</DayNumber>
-      <DayDate>2026-12-16</DayDate>
-      <HolidayName></HolidayName>
-      <Comment></Comment>
-      <SchedShiftList>
-        <SchedShift>
-          <ShiftId>59820dc1b98e4f83a7e1a824015ccc89</ShiftId>
-          <SchedProviderList>
-            <SchedProvider>
-              <ProviderId>e2a9ae0e84b44bd39569b38a0158fd44</ProviderId>
-              <ScheduledStart>2026-12-16T07:00:00-07:00</ScheduledStart>
-              <ScheduledEnd>2026-12-16T15:00:00-07:00</ScheduledEnd>
-              <WorkedStart>2026-12-16T07:00:00-07:00</WorkedStart>
-              <WorkedEnd>2026-12-16T15:00:00-07:00</WorkedEnd>
-            </SchedProvider>
-          </SchedProviderList>
-        </SchedShift>
-        <SchedShift>
-          <ShiftId>718a8e2b87df48d0bbe8a824015d02ca</ShiftId>
-          <SchedProviderList>
-            <SchedProvider>
-              <ProviderId>bfe1d627e80b4e679785e3c0cfe040c9</ProviderId>
-              <ScheduledStart>2026-12-16T12:00:00-07:00</ScheduledStart>
-              <ScheduledEnd>2026-12-17T00:00:00-07:00</ScheduledEnd>
-              <WorkedStart>2026-12-16T12:00:00-07:00</WorkedStart>
-              <WorkedEnd>2026-12-17T00:00:00-07:00</WorkedEnd>
-            </SchedProvider>
-          </SchedProviderList>
-        </SchedShift>
-        <SchedShift>
-          <ShiftId>2980f0966b034ca8abd6a824015d3230</ShiftId>
-          <SchedProviderList>
-            <SchedProvider>
-              <ProviderId>cda2beca98f34d0a83cb50c46df9277f</ProviderId>
-              <ScheduledStart>2026-12-16T15:00:00-07:00</ScheduledStart>
-              <ScheduledEnd>2026-12-16T23:00:00-07:00</ScheduledEnd>
-              <WorkedStart>2026-12-16T15:00:00-07:00</WorkedStart>
-              <WorkedEnd>2026-12-16T23:00:00-07:00</WorkedEnd>
-            </SchedProvider>
-          </SchedProviderList>
-        </SchedShift>
-        <SchedShift>
-          <ShiftId>77cfcf3c76c34942bc2ba824015d5876</ShiftId>
-          <SchedProviderList>
-            <SchedProvider>
-              <ProviderId>77d36e6a29fb492e874d579da1b73a26</ProviderId>
-              <ScheduledStart>2026-12-16T23:00:00-07:00</ScheduledStart>
-              <ScheduledEnd>2026-12-17T07:00:00-07:00</ScheduledEnd>
-              <WorkedStart>2026-12-16T23:00:00-07:00</WorkedStart>
-              <WorkedEnd>2026-12-17T07:00:00-07:00</WorkedEnd>
-            </SchedProvider>
-          </SchedProviderList>
-        </SchedShift>
-      </SchedShiftList>
-    </Day>
-    <Day>
-      <DayNumber>17</DayNumber>
-      <DayDate>2026-12-17</DayDate>
-      <HolidayName></HolidayName>
-      <Comment></Comment>
-      <SchedShiftList>
-        <SchedShift>
-          <ShiftId>59820dc1b98e4f83a7e1a824015ccc89</ShiftId>
-          <SchedProviderList>
-            <SchedProvider>
-              <ProviderId>e586b25fbe404794ad24b3ae0064c372</ProviderId>
-              <ScheduledStart>2026-12-17T07:00:00-07:00</ScheduledStart>
-              <ScheduledEnd>2026-12-17T15:00:00-07:00</ScheduledEnd>
-              <WorkedStart>2026-12-17T07:00:00-07:00</WorkedStart>
-              <WorkedEnd>2026-12-17T15:00:00-07:00</WorkedEnd>
-            </SchedProvider>
-          </SchedProviderList>
-        </SchedShift>
-        <SchedShift>
-          <ShiftId>718a8e2b87df48d0bbe8a824015d02ca</ShiftId>
-          <SchedProviderList>
-            <SchedProvider>
-              <ProviderId>e2a9ae0e84b44bd39569b38a0158fd44</ProviderId>
-              <ScheduledStart>2026-12-17T12:00:00-07:00</ScheduledStart>
-              <ScheduledEnd>2026-12-18T00:00:00-07:00</ScheduledEnd>
-              <WorkedStart>2026-12-17T12:00:00-07:00</WorkedStart>
-              <WorkedEnd>2026-12-18T00:00:00-07:00</WorkedEnd>
-            </SchedProvider>
-          </SchedProviderList>
-        </SchedShift>
-        <SchedShift>
-          <ShiftId>2980f0966b034ca8abd6a824015d3230</ShiftId>
-          <SchedProviderList>
-            <SchedProvider>
-              <ProviderId>e607b16d347e47a6989eb38a015ad0c9</ProviderId>
-              <ScheduledStart>2026-12-17T15:00:00-07:00</ScheduledStart>
-              <ScheduledEnd>2026-12-17T23:00:00-07:00</ScheduledEnd>
-              <WorkedStart>2026-12-17T15:00:00-07:00</WorkedStart>
-              <WorkedEnd>2026-12-17T23:00:00-07:00</WorkedEnd>
-            </SchedProvider>
-          </SchedProviderList>
-        </SchedShift>
-        <SchedShift>
-          <ShiftId>77cfcf3c76c34942bc2ba824015d5876</ShiftId>
-          <SchedProviderList>
-            <SchedProvider>
-              <ProviderId>c58536932f874be6896aa2128b190916</ProviderId>
-              <ScheduledStart>2026-12-17T23:00:00-07:00</ScheduledStart>
-              <ScheduledEnd>2026-12-18T07:00:00-07:00</ScheduledEnd>
-              <WorkedStart>2026-12-17T23:00:00-07:00</WorkedStart>
-              <WorkedEnd>2026-12-18T07:00:00-07:00</WorkedEnd>
-            </SchedProvider>
-          </SchedProviderList>
-        </SchedShift>
-      </SchedShiftList>
-    </Day>
-    <Day>
-      <DayNumber>18</DayNumber>
-      <DayDate>2026-12-18</DayDate>
-      <HolidayName></HolidayName>
-      <Comment></Comment>
-      <SchedShiftList>
-        <SchedShift>
-          <ShiftId>59820dc1b98e4f83a7e1a824015ccc89</ShiftId>
-          <SchedProviderList>
-            <SchedProvider>
-              <ProviderId>9df10bfe84c64b2d8192b38a015e1063</ProviderId>
-              <ScheduledStart>2026-12-18T07:00:00-07:00</ScheduledStart>
-              <ScheduledEnd>2026-12-18T15:00:00-07:00</ScheduledEnd>
-              <WorkedStart>2026-12-18T07:00:00-07:00</WorkedStart>
-              <WorkedEnd>2026-12-18T15:00:00-07:00</WorkedEnd>
-            </SchedProvider>
-          </SchedProviderList>
-        </SchedShift>
-        <SchedShift>
-          <ShiftId>718a8e2b87df48d0bbe8a824015d02ca</ShiftId>
-          <SchedProviderList>
-            <SchedProvider>
-              <ProviderId>cda2beca98f34d0a83cb50c46df9277f</ProviderId>
-              <ScheduledStart>2026-12-18T12:00:00-07:00</ScheduledStart>
-              <ScheduledEnd>2026-12-18T14:00:00-07:00</ScheduledEnd>
-              <WorkedStart>2026-12-18T12:00:00-07:00</WorkedStart>
-              <WorkedEnd>2026-12-18T14:00:00-07:00</WorkedEnd>
-            </SchedProvider>
-            <SchedProvider>
-              <ProviderId>1d441a3cffb444c083a1a9740160c6d1</ProviderId>
-              <ScheduledStart>2026-12-18T14:00:00-07:00</ScheduledStart>
-              <ScheduledEnd>2026-12-19T00:00:00-07:00</ScheduledEnd>
-              <WorkedStart>2026-12-18T14:00:00-07:00</WorkedStart>
-              <WorkedEnd>2026-12-19T00:00:00-07:00</WorkedEnd>
-            </SchedProvider>
-          </SchedProviderList>
-        </SchedShift>
-        <SchedShift>
-          <ShiftId>2980f0966b034ca8abd6a824015d3230</ShiftId>
-          <SchedProviderList>
-            <SchedProvider>
-              <ProviderId>c58536932f874be6896aa2128b190916</ProviderId>
-              <ScheduledStart>2026-12-18T15:00:00-07:00</ScheduledStart>
-              <ScheduledEnd>2026-12-18T16:00:00-07:00</ScheduledEnd>
-              <WorkedStart>2026-12-18T15:00:00-07:00</WorkedStart>
-              <WorkedEnd>2026-12-18T16:00:00-07:00</WorkedEnd>
-            </SchedProvider>
-            <SchedProvider>
-              <ProviderId>a144fc52605e43949300988c67b79dcc</ProviderId>
-              <ScheduledStart>2026-12-18T16:00:00-07:00</ScheduledStart>
-              <ScheduledEnd>2026-12-18T23:00:00-07:00</ScheduledEnd>
-              <WorkedStart>2026-12-18T16:00:00-07:00</WorkedStart>
-              <WorkedEnd>2026-12-18T23:00:00-07:00</WorkedEnd>
-            </SchedProvider>
-          </SchedProviderList>
-        </SchedShift>
-        <SchedShift>
-          <ShiftId>77cfcf3c76c34942bc2ba824015d5876</ShiftId>
-          <SchedProviderList>
-            <SchedProvider>
-              <ProviderId>77d36e6a29fb492e874d579da1b73a26</ProviderId>
-              <ScheduledStart>2026-12-18T23:00:00-07:00</ScheduledStart>
-              <ScheduledEnd>2026-12-19T07:00:00-07:00</ScheduledEnd>
-              <WorkedStart>2026-12-18T23:00:00-07:00</WorkedStart>
-              <WorkedEnd>2026-12-19T07:00:00-07:00</WorkedEnd>
-            </SchedProvider>
-          </SchedProviderList>
-        </SchedShift>
-      </SchedShiftList>
-    </Day>
-    <Day>
-      <DayNumber>19</DayNumber>
-      <DayDate>2026-12-19</DayDate>
-      <HolidayName></HolidayName>
-      <Comment></Comment>
-      <SchedShiftList>
-        <SchedShift>
-          <ShiftId>59820dc1b98e4f83a7e1a824015ccc89</ShiftId>
-          <SchedProviderList>
-            <SchedProvider>
-              <ProviderId>9df10bfe84c64b2d8192b38a015e1063</ProviderId>
-              <ScheduledStart>2026-12-19T07:00:00-07:00</ScheduledStart>
-              <ScheduledEnd>2026-12-19T15:00:00-07:00</ScheduledEnd>
-              <WorkedStart>2026-12-19T07:00:00-07:00</WorkedStart>
-              <WorkedEnd>2026-12-19T15:00:00-07:00</WorkedEnd>
-            </SchedProvider>
-          </SchedProviderList>
-        </SchedShift>
-        <SchedShift>
-          <ShiftId>718a8e2b87df48d0bbe8a824015d02ca</ShiftId>
-          <SchedProviderList>
-            <SchedProvider>
-              <ProviderId>1d441a3cffb444c083a1a9740160c6d1</ProviderId>
-              <ScheduledStart>2026-12-19T12:00:00-07:00</ScheduledStart>
-              <ScheduledEnd>2026-12-20T00:00:00-07:00</ScheduledEnd>
-              <WorkedStart>2026-12-19T12:00:00-07:00</WorkedStart>
-              <WorkedEnd>2026-12-20T00:00:00-07:00</WorkedEnd>
-            </SchedProvider>
-          </SchedProviderList>
-        </SchedShift>
-        <SchedShift>
-          <ShiftId>2980f0966b034ca8abd6a824015d3230</ShiftId>
-          <SchedProviderList>
-            <SchedProvider>
-              <ProviderId>e2a9ae0e84b44bd39569b38a0158fd44</ProviderId>
-              <ScheduledStart>2026-12-19T15:00:00-07:00</ScheduledStart>
-              <ScheduledEnd>2026-12-19T23:00:00-07:00</ScheduledEnd>
-              <WorkedStart>2026-12-19T15:00:00-07:00</WorkedStart>
-              <WorkedEnd>2026-12-19T23:00:00-07:00</WorkedEnd>
-            </SchedProvider>
-          </SchedProviderList>
-        </SchedShift>
-        <SchedShift>
-          <ShiftId>77cfcf3c76c34942bc2ba824015d5876</ShiftId>
-          <SchedProviderList>
-            <SchedProvider>
-              <ProviderId>64cdb51801324fe89aa0663d0c8ab79f</ProviderId>
-              <ScheduledStart>2026-12-19T23:00:00-07:00</ScheduledStart>
-              <ScheduledEnd>2026-12-20T07:00:00-07:00</ScheduledEnd>
-              <WorkedStart>2026-12-19T23:00:00-07:00</WorkedStart>
-              <WorkedEnd>2026-12-20T07:00:00-07:00</WorkedEnd>
-            </SchedProvider>
-          </SchedProviderList>
-        </SchedShift>
-      </SchedShiftList>
-    </Day>
-    <Day>
-      <DayNumber>20</DayNumber>
-      <DayDate>2026-12-20</DayDate>
-      <HolidayName></HolidayName>
-      <Comment></Comment>
-      <SchedShiftList>
-        <SchedShift>
-          <ShiftId>59820dc1b98e4f83a7e1a824015ccc89</ShiftId>
-          <SchedProviderList>
-            <SchedProvider>
-              <ProviderId>e586b25fbe404794ad24b3ae0064c372</ProviderId>
-              <ScheduledStart>2026-12-20T07:00:00-07:00</ScheduledStart>
-              <ScheduledEnd>2026-12-20T15:00:00-07:00</ScheduledEnd>
-              <WorkedStart>2026-12-20T07:00:00-07:00</WorkedStart>
-              <WorkedEnd>2026-12-20T15:00:00-07:00</WorkedEnd>
-            </SchedProvider>
-          </SchedProviderList>
-        </SchedShift>
-        <SchedShift>
-          <ShiftId>718a8e2b87df48d0bbe8a824015d02ca</ShiftId>
-          <SchedProviderList>
-            <SchedProvider>
-              <ProviderId>bfe1d627e80b4e679785e3c0cfe040c9</ProviderId>
-              <ScheduledStart>2026-12-20T12:00:00-07:00</ScheduledStart>
-              <ScheduledEnd>2026-12-21T00:00:00-07:00</ScheduledEnd>
-              <WorkedStart>2026-12-20T12:00:00-07:00</WorkedStart>
-              <WorkedEnd>2026-12-21T00:00:00-07:00</WorkedEnd>
-            </SchedProvider>
-          </SchedProviderList>
-        </SchedShift>
-        <SchedShift>
-          <ShiftId>2980f0966b034ca8abd6a824015d3230</ShiftId>
-          <SchedProviderList>
-            <SchedProvider>
-              <ProviderId>a144fc52605e43949300988c67b79dcc</ProviderId>
-              <ScheduledStart>2026-12-20T15:00:00-07:00</ScheduledStart>
-              <ScheduledEnd>2026-12-20T23:00:00-07:00</ScheduledEnd>
-              <WorkedStart>2026-12-20T15:00:00-07:00</WorkedStart>
-              <WorkedEnd>2026-12-20T23:00:00-07:00</WorkedEnd>
-            </SchedProvider>
-          </SchedProviderList>
-        </SchedShift>
-        <SchedShift>
-          <ShiftId>77cfcf3c76c34942bc2ba824015d5876</ShiftId>
-          <SchedProviderList>
-            <SchedProvider>
-              <ProviderId>878961abf3b24a7bb1d3e773c1ae322f</ProviderId>
-              <ScheduledStart>2026-12-20T23:00:00-07:00</ScheduledStart>
-              <ScheduledEnd>2026-12-21T07:00:00-07:00</ScheduledEnd>
-              <WorkedStart>2026-12-20T23:00:00-07:00</WorkedStart>
-              <WorkedEnd>2026-12-21T07:00:00-07:00</WorkedEnd>
-            </SchedProvider>
-          </SchedProviderList>
-        </SchedShift>
-      </SchedShiftList>
-    </Day>
-    <Day>
-      <DayNumber>21</DayNumber>
-      <DayDate>2026-12-21</DayDate>
-      <HolidayName></HolidayName>
-      <Comment></Comment>
-      <SchedShiftList>
-        <SchedShift>
-          <ShiftId>59820dc1b98e4f83a7e1a824015ccc89</ShiftId>
-          <SchedProviderList>
-            <SchedProvider>
-              <ProviderId>11890dc7746c4e48a783b38a0159e1a3</ProviderId>
-              <ScheduledStart>2026-12-21T07:00:00-07:00</ScheduledStart>
-              <ScheduledEnd>2026-12-21T15:00:00-07:00</ScheduledEnd>
-              <WorkedStart>2026-12-21T07:00:00-07:00</WorkedStart>
-              <WorkedEnd>2026-12-21T15:00:00-07:00</WorkedEnd>
-            </SchedProvider>
-          </SchedProviderList>
-        </SchedShift>
-        <SchedShift>
-          <ShiftId>718a8e2b87df48d0bbe8a824015d02ca</ShiftId>
-          <SchedProviderList>
-            <SchedProvider>
-              <ProviderId>fb56956283964b11a35db19500bfd979</ProviderId>
-              <ScheduledStart>2026-12-21T12:00:00-07:00</ScheduledStart>
-              <ScheduledEnd>2026-12-21T20:00:00-07:00</ScheduledEnd>
-              <WorkedStart>2026-12-21T12:00:00-07:00</WorkedStart>
-              <WorkedEnd>2026-12-21T20:00:00-07:00</WorkedEnd>
-            </SchedProvider>
-            <SchedProvider>
-              <ProviderId>24b131ab8c58434cb12281a1652df689</ProviderId>
-              <ScheduledStart>2026-12-21T20:00:00-07:00</ScheduledStart>
-              <ScheduledEnd>2026-12-22T00:00:00-07:00</ScheduledEnd>
-              <WorkedStart>2026-12-21T20:00:00-07:00</WorkedStart>
-              <WorkedEnd>2026-12-22T00:00:00-07:00</WorkedEnd>
-            </SchedProvider>
-          </SchedProviderList>
-        </SchedShift>
-        <SchedShift>
-          <ShiftId>2980f0966b034ca8abd6a824015d3230</ShiftId>
-          <SchedProviderList>
-            <SchedProvider>
-              <ProviderId>aa06f4a203fa4bb0bf1fb38a015a9f0c</ProviderId>
-              <ScheduledStart>2026-12-21T15:00:00-07:00</ScheduledStart>
-              <ScheduledEnd>2026-12-21T23:00:00-07:00</ScheduledEnd>
-              <WorkedStart>2026-12-21T15:00:00-07:00</WorkedStart>
-              <WorkedEnd>2026-12-21T23:00:00-07:00</WorkedEnd>
-            </SchedProvider>
-          </SchedProviderList>
-        </SchedShift>
-        <SchedShift>
-          <ShiftId>77cfcf3c76c34942bc2ba824015d5876</ShiftId>
-          <SchedProviderList>
-            <SchedProvider>
-              <ProviderId>5e8549c694c84e64bd9bb19500bf6b3a</ProviderId>
-              <ScheduledStart>2026-12-21T23:00:00-07:00</ScheduledStart>
-              <ScheduledEnd>2026-12-22T07:00:00-07:00</ScheduledEnd>
-              <WorkedStart>2026-12-21T23:00:00-07:00</WorkedStart>
-              <WorkedEnd>2026-12-22T07:00:00-07:00</WorkedEnd>
-            </SchedProvider>
-          </SchedProviderList>
-        </SchedShift>
-      </SchedShiftList>
-    </Day>
-    <Day>
-      <DayNumber>22</DayNumber>
-      <DayDate>2026-12-22</DayDate>
-      <HolidayName></HolidayName>
-      <Comment></Comment>
-      <SchedShiftList>
-        <SchedShift>
-          <ShiftId>59820dc1b98e4f83a7e1a824015ccc89</ShiftId>
-          <SchedProviderList>
-            <SchedProvider>
-              <ProviderId>93bb0f5a896941988e139172ea5ca5e4</ProviderId>
-              <ScheduledStart>2026-12-22T07:00:00-07:00</ScheduledStart>
-              <ScheduledEnd>2026-12-22T15:00:00-07:00</ScheduledEnd>
-              <WorkedStart>2026-12-22T07:00:00-07:00</WorkedStart>
-              <WorkedEnd>2026-12-22T15:00:00-07:00</WorkedEnd>
-            </SchedProvider>
-          </SchedProviderList>
-        </SchedShift>
-        <SchedShift>
-          <ShiftId>718a8e2b87df48d0bbe8a824015d02ca</ShiftId>
-          <SchedProviderList>
-            <SchedProvider>
-              <ProviderId>a144fc52605e43949300988c67b79dcc</ProviderId>
-              <ScheduledStart>2026-12-22T12:00:00-07:00</ScheduledStart>
-              <ScheduledEnd>2026-12-23T00:00:00-07:00</ScheduledEnd>
-              <WorkedStart>2026-12-22T12:00:00-07:00</WorkedStart>
-              <WorkedEnd>2026-12-23T00:00:00-07:00</WorkedEnd>
-            </SchedProvider>
-          </SchedProviderList>
-        </SchedShift>
-        <SchedShift>
-          <ShiftId>2980f0966b034ca8abd6a824015d3230</ShiftId>
-          <SchedProviderList>
-            <SchedProvider>
-              <ProviderId>e586b25fbe404794ad24b3ae0064c372</ProviderId>
-              <ScheduledStart>2026-12-22T15:00:00-07:00</ScheduledStart>
-              <ScheduledEnd>2026-12-22T23:00:00-07:00</ScheduledEnd>
-              <WorkedStart>2026-12-22T15:00:00-07:00</WorkedStart>
-              <WorkedEnd>2026-12-22T23:00:00-07:00</WorkedEnd>
-            </SchedProvider>
-          </SchedProviderList>
-        </SchedShift>
-        <SchedShift>
-          <ShiftId>77cfcf3c76c34942bc2ba824015d5876</ShiftId>
-          <SchedProviderList>
-            <SchedProvider>
-              <ProviderId>77d36e6a29fb492e874d579da1b73a26</ProviderId>
-              <ScheduledStart>2026-12-22T23:00:00-07:00</ScheduledStart>
-              <ScheduledEnd>2026-12-23T07:00:00-07:00</ScheduledEnd>
-              <WorkedStart>2026-12-22T23:00:00-07:00</WorkedStart>
-              <WorkedEnd>2026-12-23T07:00:00-07:00</WorkedEnd>
-            </SchedProvider>
-          </SchedProviderList>
-        </SchedShift>
-      </SchedShiftList>
-    </Day>
-    <Day>
-      <DayNumber>23</DayNumber>
-      <DayDate>2026-12-23</DayDate>
-      <HolidayName></HolidayName>
-      <Comment></Comment>
-      <SchedShiftList>
-        <SchedShift>
-          <ShiftId>59820dc1b98e4f83a7e1a824015ccc89</ShiftId>
-          <SchedProviderList>
-            <SchedProvider>
-              <ProviderId>478bf23ecc0e44c7b47723b1039754df</ProviderId>
-              <ScheduledStart>2026-12-23T07:00:00-07:00</ScheduledStart>
-              <ScheduledEnd>2026-12-23T15:00:00-07:00</ScheduledEnd>
-              <WorkedStart>2026-12-23T07:00:00-07:00</WorkedStart>
-              <WorkedEnd>2026-12-23T15:00:00-07:00</WorkedEnd>
-            </SchedProvider>
-          </SchedProviderList>
-        </SchedShift>
-        <SchedShift>
-          <ShiftId>718a8e2b87df48d0bbe8a824015d02ca</ShiftId>
-          <SchedProviderList>
-            <SchedProvider>
-              <ProviderId>24b131ab8c58434cb12281a1652df689</ProviderId>
-              <ScheduledStart>2026-12-23T12:00:00-07:00</ScheduledStart>
-              <ScheduledEnd>2026-12-23T20:00:00-07:00</ScheduledEnd>
-              <WorkedStart>2026-12-23T12:00:00-07:00</WorkedStart>
-              <WorkedEnd>2026-12-23T20:00:00-07:00</WorkedEnd>
-            </SchedProvider>
-            <SchedProvider>
-              <ProviderId>fb56956283964b11a35db19500bfd979</ProviderId>
-              <ScheduledStart>2026-12-23T20:00:00-07:00</ScheduledStart>
-              <ScheduledEnd>2026-12-24T00:00:00-07:00</ScheduledEnd>
-              <WorkedStart>2026-12-23T20:00:00-07:00</WorkedStart>
-              <WorkedEnd>2026-12-24T00:00:00-07:00</WorkedEnd>
-            </SchedProvider>
-          </SchedProviderList>
-        </SchedShift>
-        <SchedShift>
-          <ShiftId>2980f0966b034ca8abd6a824015d3230</ShiftId>
-          <SchedProviderList>
-            <SchedProvider>
-              <ProviderId>478bf23ecc0e44c7b47723b1039754df</ProviderId>
-              <ScheduledStart>2026-12-23T15:00:00-07:00</ScheduledStart>
-              <ScheduledEnd>2026-12-23T23:00:00-07:00</ScheduledEnd>
-              <WorkedStart>2026-12-23T15:00:00-07:00</WorkedStart>
-              <WorkedEnd>2026-12-23T23:00:00-07:00</WorkedEnd>
-            </SchedProvider>
-          </SchedProviderList>
-        </SchedShift>
-        <SchedShift>
-          <ShiftId>77cfcf3c76c34942bc2ba824015d5876</ShiftId>
-          <SchedProviderList>
-            <SchedProvider>
-              <ProviderId>9df10bfe84c64b2d8192b38a015e1063</ProviderId>
-              <ScheduledStart>2026-12-23T23:00:00-07:00</ScheduledStart>
-              <ScheduledEnd>2026-12-24T07:00:00-07:00</ScheduledEnd>
-              <WorkedStart>2026-12-23T23:00:00-07:00</WorkedStart>
-              <WorkedEnd>2026-12-24T07:00:00-07:00</WorkedEnd>
-            </SchedProvider>
-          </SchedProviderList>
-        </SchedShift>
-      </SchedShiftList>
-    </Day>
-    <Day>
-      <DayNumber>24</DayNumber>
-      <DayDate>2026-12-24</DayDate>
-      <HolidayName></HolidayName>
-      <Comment></Comment>
-      <SchedShiftList>
-        <SchedShift>
-          <ShiftId>59820dc1b98e4f83a7e1a824015ccc89</ShiftId>
-          <SchedProviderList>
-            <SchedProvider>
-              <ProviderId>acf91725e5ed4744b5c1a32ddf122bc0</ProviderId>
-              <ScheduledStart>2026-12-24T07:00:00-07:00</ScheduledStart>
-              <ScheduledEnd>2026-12-24T15:00:00-07:00</ScheduledEnd>
-              <WorkedStart>2026-12-24T07:00:00-07:00</WorkedStart>
-              <WorkedEnd>2026-12-24T15:00:00-07:00</WorkedEnd>
-            </SchedProvider>
-          </SchedProviderList>
-        </SchedShift>
-        <SchedShift>
-          <ShiftId>718a8e2b87df48d0bbe8a824015d02ca</ShiftId>
-          <SchedProviderList>
-            <SchedProvider>
-              <ProviderId>1d441a3cffb444c083a1a9740160c6d1</ProviderId>
-              <ScheduledStart>2026-12-24T12:00:00-07:00</ScheduledStart>
-              <ScheduledEnd>2026-12-25T00:00:00-07:00</ScheduledEnd>
-              <WorkedStart>2026-12-24T12:00:00-07:00</WorkedStart>
-              <WorkedEnd>2026-12-25T00:00:00-07:00</WorkedEnd>
-            </SchedProvider>
-          </SchedProviderList>
-        </SchedShift>
-        <SchedShift>
-          <ShiftId>2980f0966b034ca8abd6a824015d3230</ShiftId>
-          <SchedProviderList>
-            <SchedProvider>
-              <ProviderId>6b479240b5024bcdab1cd9544a02a69d</ProviderId>
-              <ScheduledStart>2026-12-24T15:00:00-07:00</ScheduledStart>
-              <ScheduledEnd>2026-12-24T23:00:00-07:00</ScheduledEnd>
-              <WorkedStart>2026-12-24T15:00:00-07:00</WorkedStart>
-              <WorkedEnd>2026-12-24T23:00:00-07:00</WorkedEnd>
-            </SchedProvider>
-          </SchedProviderList>
-        </SchedShift>
-        <SchedShift>
-          <ShiftId>77cfcf3c76c34942bc2ba824015d5876</ShiftId>
-          <SchedProviderList>
-            <SchedProvider>
-              <ProviderId>77d36e6a29fb492e874d579da1b73a26</ProviderId>
-              <ScheduledStart>2026-12-24T23:00:00-07:00</ScheduledStart>
-              <ScheduledEnd>2026-12-25T07:00:00-07:00</ScheduledEnd>
-              <WorkedStart>2026-12-24T23:00:00-07:00</WorkedStart>
-              <WorkedEnd>2026-12-25T07:00:00-07:00</WorkedEnd>
-            </SchedProvider>
-          </SchedProviderList>
-        </SchedShift>
-      </SchedShiftList>
-    </Day>
-    <Day>
-      <DayNumber>25</DayNumber>
-      <DayDate>2026-12-25</DayDate>
-      <HolidayName>Christmas Day</HolidayName>
-      <Comment></Comment>
-      <SchedShiftList>
-        <SchedShift>
-          <ShiftId>59820dc1b98e4f83a7e1a824015ccc89</ShiftId>
-          <SchedProviderList>
-            <SchedProvider>
-              <ProviderId>a144fc52605e43949300988c67b79dcc</ProviderId>
-              <ScheduledStart>2026-12-25T07:00:00-07:00</ScheduledStart>
-              <ScheduledEnd>2026-12-25T15:00:00-07:00</ScheduledEnd>
-              <WorkedStart>2026-12-25T07:00:00-07:00</WorkedStart>
-              <WorkedEnd>2026-12-25T15:00:00-07:00</WorkedEnd>
-            </SchedProvider>
-          </SchedProviderList>
-        </SchedShift>
-        <SchedShift>
-          <ShiftId>718a8e2b87df48d0bbe8a824015d02ca</ShiftId>
-          <SchedProviderList>
-            <SchedProvider>
-              <ProviderId>11890dc7746c4e48a783b38a0159e1a3</ProviderId>
-              <ScheduledStart>2026-12-25T12:00:00-07:00</ScheduledStart>
-              <ScheduledEnd>2026-12-26T00:00:00-07:00</ScheduledEnd>
-              <WorkedStart>2026-12-25T12:00:00-07:00</WorkedStart>
-              <WorkedEnd>2026-12-26T00:00:00-07:00</WorkedEnd>
-            </SchedProvider>
-          </SchedProviderList>
-        </SchedShift>
-        <SchedShift>
-          <ShiftId>2980f0966b034ca8abd6a824015d3230</ShiftId>
-          <SchedProviderList>
-            <SchedProvider>
-              <ProviderId>9c9189bf89964049ad0394d92dbb53a9</ProviderId>
-              <ScheduledStart>2026-12-25T15:00:00-07:00</ScheduledStart>
-              <ScheduledEnd>2026-12-25T23:00:00-07:00</ScheduledEnd>
-              <WorkedStart>2026-12-25T15:00:00-07:00</WorkedStart>
-              <WorkedEnd>2026-12-25T23:00:00-07:00</WorkedEnd>
-            </SchedProvider>
-          </SchedProviderList>
-        </SchedShift>
-        <SchedShift>
-          <ShiftId>77cfcf3c76c34942bc2ba824015d5876</ShiftId>
-          <SchedProviderList>
-            <SchedProvider>
-              <ProviderId>cda2beca98f34d0a83cb50c46df9277f</ProviderId>
-              <ScheduledStart>2026-12-25T23:00:00-07:00</ScheduledStart>
-              <ScheduledEnd>2026-12-26T07:00:00-07:00</ScheduledEnd>
-              <WorkedStart>2026-12-25T23:00:00-07:00</WorkedStart>
-              <WorkedEnd>2026-12-26T07:00:00-07:00</WorkedEnd>
+              <ScheduledStart>2027-01-25T23:00:00-07:00</ScheduledStart>
+              <ScheduledEnd>2027-01-26T07:00:00-07:00</ScheduledEnd>
+              <WorkedStart>2027-01-25T23:00:00-07:00</WorkedStart>
+              <WorkedEnd>2027-01-26T07:00:00-07:00</WorkedEnd>
             </SchedProvider>
           </SchedProviderList>
         </SchedShift>
@@ -2636,152 +2544,19 @@
     </Day>
     <Day>
       <DayNumber>26</DayNumber>
-      <DayDate>2026-12-26</DayDate>
+      <DayDate>2027-01-26</DayDate>
       <HolidayName></HolidayName>
       <Comment></Comment>
       <SchedShiftList>
         <SchedShift>
           <ShiftId>59820dc1b98e4f83a7e1a824015ccc89</ShiftId>
-          <SchedProviderList>
-            <SchedProvider>
-              <ProviderId>c58536932f874be6896aa2128b190916</ProviderId>
-              <ScheduledStart>2026-12-26T07:00:00-07:00</ScheduledStart>
-              <ScheduledEnd>2026-12-26T14:00:00-07:00</ScheduledEnd>
-              <WorkedStart>2026-12-26T07:00:00-07:00</WorkedStart>
-              <WorkedEnd>2026-12-26T14:00:00-07:00</WorkedEnd>
-            </SchedProvider>
-            <SchedProvider>
-              <ProviderId>a144fc52605e43949300988c67b79dcc</ProviderId>
-              <ScheduledStart>2026-12-26T14:00:00-07:00</ScheduledStart>
-              <ScheduledEnd>2026-12-26T15:00:00-07:00</ScheduledEnd>
-              <WorkedStart>2026-12-26T14:00:00-07:00</WorkedStart>
-              <WorkedEnd>2026-12-26T15:00:00-07:00</WorkedEnd>
-            </SchedProvider>
-          </SchedProviderList>
-        </SchedShift>
-        <SchedShift>
-          <ShiftId>718a8e2b87df48d0bbe8a824015d02ca</ShiftId>
-          <SchedProviderList>
-            <SchedProvider>
-              <ProviderId>a7cf6c02837d4fb984e97bdaf3a0cdc9</ProviderId>
-              <ScheduledStart>2026-12-26T12:00:00-07:00</ScheduledStart>
-              <ScheduledEnd>2026-12-26T18:00:00-07:00</ScheduledEnd>
-              <WorkedStart>2026-12-26T12:00:00-07:00</WorkedStart>
-              <WorkedEnd>2026-12-26T18:00:00-07:00</WorkedEnd>
-            </SchedProvider>
-            <SchedProvider>
-              <ProviderId>a144fc52605e43949300988c67b79dcc</ProviderId>
-              <ScheduledStart>2026-12-26T18:00:00-07:00</ScheduledStart>
-              <ScheduledEnd>2026-12-26T22:00:00-07:00</ScheduledEnd>
-              <WorkedStart>2026-12-26T18:00:00-07:00</WorkedStart>
-              <WorkedEnd>2026-12-26T22:00:00-07:00</WorkedEnd>
-            </SchedProvider>
-            <SchedProvider>
-              <ProviderId>24b131ab8c58434cb12281a1652df689</ProviderId>
-              <ScheduledStart>2026-12-26T22:00:00-07:00</ScheduledStart>
-              <ScheduledEnd>2026-12-27T00:00:00-07:00</ScheduledEnd>
-              <WorkedStart>2026-12-26T22:00:00-07:00</WorkedStart>
-              <WorkedEnd>2026-12-27T00:00:00-07:00</WorkedEnd>
-            </SchedProvider>
-          </SchedProviderList>
-        </SchedShift>
-        <SchedShift>
-          <ShiftId>2980f0966b034ca8abd6a824015d3230</ShiftId>
           <SchedProviderList>
             <SchedProvider>
               <ProviderId>fb56956283964b11a35db19500bfd979</ProviderId>
-              <ScheduledStart>2026-12-26T15:00:00-07:00</ScheduledStart>
-              <ScheduledEnd>2026-12-26T23:00:00-07:00</ScheduledEnd>
-              <WorkedStart>2026-12-26T15:00:00-07:00</WorkedStart>
-              <WorkedEnd>2026-12-26T23:00:00-07:00</WorkedEnd>
-            </SchedProvider>
-          </SchedProviderList>
-        </SchedShift>
-        <SchedShift>
-          <ShiftId>77cfcf3c76c34942bc2ba824015d5876</ShiftId>
-          <SchedProviderList>
-            <SchedProvider>
-              <ProviderId>15eb6bf6b49e4d3dbc72994d4817efe3</ProviderId>
-              <ScheduledStart>2026-12-26T23:00:00-07:00</ScheduledStart>
-              <ScheduledEnd>2026-12-27T07:00:00-07:00</ScheduledEnd>
-              <WorkedStart>2026-12-26T23:00:00-07:00</WorkedStart>
-              <WorkedEnd>2026-12-27T07:00:00-07:00</WorkedEnd>
-            </SchedProvider>
-          </SchedProviderList>
-        </SchedShift>
-      </SchedShiftList>
-    </Day>
-    <Day>
-      <DayNumber>27</DayNumber>
-      <DayDate>2026-12-27</DayDate>
-      <HolidayName></HolidayName>
-      <Comment></Comment>
-      <SchedShiftList>
-        <SchedShift>
-          <ShiftId>59820dc1b98e4f83a7e1a824015ccc89</ShiftId>
-          <SchedProviderList>
-            <SchedProvider>
-              <ProviderId>93bb0f5a896941988e139172ea5ca5e4</ProviderId>
-              <ScheduledStart>2026-12-27T07:00:00-07:00</ScheduledStart>
-              <ScheduledEnd>2026-12-27T15:00:00-07:00</ScheduledEnd>
-              <WorkedStart>2026-12-27T07:00:00-07:00</WorkedStart>
-              <WorkedEnd>2026-12-27T15:00:00-07:00</WorkedEnd>
-            </SchedProvider>
-          </SchedProviderList>
-        </SchedShift>
-        <SchedShift>
-          <ShiftId>718a8e2b87df48d0bbe8a824015d02ca</ShiftId>
-          <SchedProviderList>
-            <SchedProvider>
-              <ProviderId>c58536932f874be6896aa2128b190916</ProviderId>
-              <ScheduledStart>2026-12-27T12:00:00-07:00</ScheduledStart>
-              <ScheduledEnd>2026-12-28T00:00:00-07:00</ScheduledEnd>
-              <WorkedStart>2026-12-27T12:00:00-07:00</WorkedStart>
-              <WorkedEnd>2026-12-28T00:00:00-07:00</WorkedEnd>
-            </SchedProvider>
-          </SchedProviderList>
-        </SchedShift>
-        <SchedShift>
-          <ShiftId>2980f0966b034ca8abd6a824015d3230</ShiftId>
-          <SchedProviderList>
-            <SchedProvider>
-              <ProviderId>a73fa1668e934f1fac07ff7b3464706f</ProviderId>
-              <ScheduledStart>2026-12-27T15:00:00-07:00</ScheduledStart>
-              <ScheduledEnd>2026-12-27T23:00:00-07:00</ScheduledEnd>
-              <WorkedStart>2026-12-27T15:00:00-07:00</WorkedStart>
-              <WorkedEnd>2026-12-27T23:00:00-07:00</WorkedEnd>
-            </SchedProvider>
-          </SchedProviderList>
-        </SchedShift>
-        <SchedShift>
-          <ShiftId>77cfcf3c76c34942bc2ba824015d5876</ShiftId>
-          <SchedProviderList>
-            <SchedProvider>
-              <ProviderId>cda2beca98f34d0a83cb50c46df9277f</ProviderId>
-              <ScheduledStart>2026-12-27T23:00:00-07:00</ScheduledStart>
-              <ScheduledEnd>2026-12-28T07:00:00-07:00</ScheduledEnd>
-              <WorkedStart>2026-12-27T23:00:00-07:00</WorkedStart>
-              <WorkedEnd>2026-12-28T07:00:00-07:00</WorkedEnd>
-            </SchedProvider>
-          </SchedProviderList>
-        </SchedShift>
-      </SchedShiftList>
-    </Day>
-    <Day>
-      <DayNumber>28</DayNumber>
-      <DayDate>2026-12-28</DayDate>
-      <HolidayName></HolidayName>
-      <Comment></Comment>
-      <SchedShiftList>
-        <SchedShift>
-          <ShiftId>59820dc1b98e4f83a7e1a824015ccc89</ShiftId>
-          <SchedProviderList>
-            <SchedProvider>
-              <ProviderId>af6669f8880b41f9842db19500beb8da</ProviderId>
-              <ScheduledStart>2026-12-28T07:00:00-07:00</ScheduledStart>
-              <ScheduledEnd>2026-12-28T15:00:00-07:00</ScheduledEnd>
-              <WorkedStart>2026-12-28T07:00:00-07:00</WorkedStart>
-              <WorkedEnd>2026-12-28T15:00:00-07:00</WorkedEnd>
+              <ScheduledStart>2027-01-26T07:00:00-07:00</ScheduledStart>
+              <ScheduledEnd>2027-01-26T15:00:00-07:00</ScheduledEnd>
+              <WorkedStart>2027-01-26T07:00:00-07:00</WorkedStart>
+              <WorkedEnd>2027-01-26T15:00:00-07:00</WorkedEnd>
             </SchedProvider>
           </SchedProviderList>
         </SchedShift>
@@ -2790,10 +2565,10 @@
           <SchedProviderList>
             <SchedProvider>
               <ProviderId>9c9189bf89964049ad0394d92dbb53a9</ProviderId>
-              <ScheduledStart>2026-12-28T12:00:00-07:00</ScheduledStart>
-              <ScheduledEnd>2026-12-29T00:00:00-07:00</ScheduledEnd>
-              <WorkedStart>2026-12-28T12:00:00-07:00</WorkedStart>
-              <WorkedEnd>2026-12-29T00:00:00-07:00</WorkedEnd>
+              <ScheduledStart>2027-01-26T12:00:00-07:00</ScheduledStart>
+              <ScheduledEnd>2027-01-27T00:00:00-07:00</ScheduledEnd>
+              <WorkedStart>2027-01-26T12:00:00-07:00</WorkedStart>
+              <WorkedEnd>2027-01-27T00:00:00-07:00</WorkedEnd>
             </SchedProvider>
           </SchedProviderList>
         </SchedShift>
@@ -2801,11 +2576,11 @@
           <ShiftId>2980f0966b034ca8abd6a824015d3230</ShiftId>
           <SchedProviderList>
             <SchedProvider>
-              <ProviderId>a7cf6c02837d4fb984e97bdaf3a0cdc9</ProviderId>
-              <ScheduledStart>2026-12-28T15:00:00-07:00</ScheduledStart>
-              <ScheduledEnd>2026-12-28T23:00:00-07:00</ScheduledEnd>
-              <WorkedStart>2026-12-28T15:00:00-07:00</WorkedStart>
-              <WorkedEnd>2026-12-28T23:00:00-07:00</WorkedEnd>
+              <ProviderId>5e8549c694c84e64bd9bb19500bf6b3a</ProviderId>
+              <ScheduledStart>2027-01-26T15:00:00-07:00</ScheduledStart>
+              <ScheduledEnd>2027-01-26T23:00:00-07:00</ScheduledEnd>
+              <WorkedStart>2027-01-26T15:00:00-07:00</WorkedStart>
+              <WorkedEnd>2027-01-26T23:00:00-07:00</WorkedEnd>
             </SchedProvider>
           </SchedProviderList>
         </SchedShift>
@@ -2813,19 +2588,19 @@
           <ShiftId>77cfcf3c76c34942bc2ba824015d5876</ShiftId>
           <SchedProviderList>
             <SchedProvider>
-              <ProviderId>acb6fcca2a0f45e4b27659948c4e300a</ProviderId>
-              <ScheduledStart>2026-12-28T23:00:00-07:00</ScheduledStart>
-              <ScheduledEnd>2026-12-29T07:00:00-07:00</ScheduledEnd>
-              <WorkedStart>2026-12-28T23:00:00-07:00</WorkedStart>
-              <WorkedEnd>2026-12-29T07:00:00-07:00</WorkedEnd>
+              <ProviderId>c58536932f874be6896aa2128b190916</ProviderId>
+              <ScheduledStart>2027-01-26T23:00:00-07:00</ScheduledStart>
+              <ScheduledEnd>2027-01-27T07:00:00-07:00</ScheduledEnd>
+              <WorkedStart>2027-01-26T23:00:00-07:00</WorkedStart>
+              <WorkedEnd>2027-01-27T07:00:00-07:00</WorkedEnd>
             </SchedProvider>
           </SchedProviderList>
         </SchedShift>
       </SchedShiftList>
     </Day>
     <Day>
-      <DayNumber>29</DayNumber>
-      <DayDate>2026-12-29</DayDate>
+      <DayNumber>27</DayNumber>
+      <DayDate>2027-01-27</DayDate>
       <HolidayName></HolidayName>
       <Comment></Comment>
       <SchedShiftList>
@@ -2833,11 +2608,11 @@
           <ShiftId>59820dc1b98e4f83a7e1a824015ccc89</ShiftId>
           <SchedProviderList>
             <SchedProvider>
-              <ProviderId>aa06f4a203fa4bb0bf1fb38a015a9f0c</ProviderId>
-              <ScheduledStart>2026-12-29T07:00:00-07:00</ScheduledStart>
-              <ScheduledEnd>2026-12-29T15:00:00-07:00</ScheduledEnd>
-              <WorkedStart>2026-12-29T07:00:00-07:00</WorkedStart>
-              <WorkedEnd>2026-12-29T15:00:00-07:00</WorkedEnd>
+              <ProviderId>cda2beca98f34d0a83cb50c46df9277f</ProviderId>
+              <ScheduledStart>2027-01-27T07:00:00-07:00</ScheduledStart>
+              <ScheduledEnd>2027-01-27T15:00:00-07:00</ScheduledEnd>
+              <WorkedStart>2027-01-27T07:00:00-07:00</WorkedStart>
+              <WorkedEnd>2027-01-27T15:00:00-07:00</WorkedEnd>
             </SchedProvider>
           </SchedProviderList>
         </SchedShift>
@@ -2846,10 +2621,10 @@
           <SchedProviderList>
             <SchedProvider>
               <ProviderId>acb6fcca2a0f45e4b27659948c4e300a</ProviderId>
-              <ScheduledStart>2026-12-29T12:00:00-07:00</ScheduledStart>
-              <ScheduledEnd>2026-12-30T00:00:00-07:00</ScheduledEnd>
-              <WorkedStart>2026-12-29T12:00:00-07:00</WorkedStart>
-              <WorkedEnd>2026-12-30T00:00:00-07:00</WorkedEnd>
+              <ScheduledStart>2027-01-27T12:00:00-07:00</ScheduledStart>
+              <ScheduledEnd>2027-01-28T00:00:00-07:00</ScheduledEnd>
+              <WorkedStart>2027-01-27T12:00:00-07:00</WorkedStart>
+              <WorkedEnd>2027-01-28T00:00:00-07:00</WorkedEnd>
             </SchedProvider>
           </SchedProviderList>
         </SchedShift>
@@ -2857,11 +2632,11 @@
           <ShiftId>2980f0966b034ca8abd6a824015d3230</ShiftId>
           <SchedProviderList>
             <SchedProvider>
-              <ProviderId>e607b16d347e47a6989eb38a015ad0c9</ProviderId>
-              <ScheduledStart>2026-12-29T15:00:00-07:00</ScheduledStart>
-              <ScheduledEnd>2026-12-29T23:00:00-07:00</ScheduledEnd>
-              <WorkedStart>2026-12-29T15:00:00-07:00</WorkedStart>
-              <WorkedEnd>2026-12-29T23:00:00-07:00</WorkedEnd>
+              <ProviderId>e586b25fbe404794ad24b3ae0064c372</ProviderId>
+              <ScheduledStart>2027-01-27T15:00:00-07:00</ScheduledStart>
+              <ScheduledEnd>2027-01-27T23:00:00-07:00</ScheduledEnd>
+              <WorkedStart>2027-01-27T15:00:00-07:00</WorkedStart>
+              <WorkedEnd>2027-01-27T23:00:00-07:00</WorkedEnd>
             </SchedProvider>
           </SchedProviderList>
         </SchedShift>
@@ -2869,19 +2644,19 @@
           <ShiftId>77cfcf3c76c34942bc2ba824015d5876</ShiftId>
           <SchedProviderList>
             <SchedProvider>
-              <ProviderId>e2a9ae0e84b44bd39569b38a0158fd44</ProviderId>
-              <ScheduledStart>2026-12-29T23:00:00-07:00</ScheduledStart>
-              <ScheduledEnd>2026-12-30T07:00:00-07:00</ScheduledEnd>
-              <WorkedStart>2026-12-29T23:00:00-07:00</WorkedStart>
-              <WorkedEnd>2026-12-30T07:00:00-07:00</WorkedEnd>
+              <ProviderId>878961abf3b24a7bb1d3e773c1ae322f</ProviderId>
+              <ScheduledStart>2027-01-27T23:00:00-07:00</ScheduledStart>
+              <ScheduledEnd>2027-01-28T07:00:00-07:00</ScheduledEnd>
+              <WorkedStart>2027-01-27T23:00:00-07:00</WorkedStart>
+              <WorkedEnd>2027-01-28T07:00:00-07:00</WorkedEnd>
             </SchedProvider>
           </SchedProviderList>
         </SchedShift>
       </SchedShiftList>
     </Day>
     <Day>
-      <DayNumber>30</DayNumber>
-      <DayDate>2026-12-30</DayDate>
+      <DayNumber>28</DayNumber>
+      <DayDate>2027-01-28</DayDate>
       <HolidayName></HolidayName>
       <Comment></Comment>
       <SchedShiftList>
@@ -2889,11 +2664,11 @@
           <ShiftId>59820dc1b98e4f83a7e1a824015ccc89</ShiftId>
           <SchedProviderList>
             <SchedProvider>
-              <ProviderId>acb6fcca2a0f45e4b27659948c4e300a</ProviderId>
-              <ScheduledStart>2026-12-30T07:00:00-07:00</ScheduledStart>
-              <ScheduledEnd>2026-12-30T15:00:00-07:00</ScheduledEnd>
-              <WorkedStart>2026-12-30T07:00:00-07:00</WorkedStart>
-              <WorkedEnd>2026-12-30T15:00:00-07:00</WorkedEnd>
+              <ProviderId>15eb6bf6b49e4d3dbc72994d4817efe3</ProviderId>
+              <ScheduledStart>2027-01-28T07:00:00-07:00</ScheduledStart>
+              <ScheduledEnd>2027-01-28T15:00:00-07:00</ScheduledEnd>
+              <WorkedStart>2027-01-28T07:00:00-07:00</WorkedStart>
+              <WorkedEnd>2027-01-28T15:00:00-07:00</WorkedEnd>
             </SchedProvider>
           </SchedProviderList>
         </SchedShift>
@@ -2902,10 +2677,10 @@
           <SchedProviderList>
             <SchedProvider>
               <ProviderId>df126a9a62d6418e8229a65a74c5a201</ProviderId>
-              <ScheduledStart>2026-12-30T12:00:00-07:00</ScheduledStart>
-              <ScheduledEnd>2026-12-31T00:00:00-07:00</ScheduledEnd>
-              <WorkedStart>2026-12-30T12:00:00-07:00</WorkedStart>
-              <WorkedEnd>2026-12-31T00:00:00-07:00</WorkedEnd>
+              <ScheduledStart>2027-01-28T12:00:00-07:00</ScheduledStart>
+              <ScheduledEnd>2027-01-29T00:00:00-07:00</ScheduledEnd>
+              <WorkedStart>2027-01-28T12:00:00-07:00</WorkedStart>
+              <WorkedEnd>2027-01-29T00:00:00-07:00</WorkedEnd>
             </SchedProvider>
           </SchedProviderList>
         </SchedShift>
@@ -2913,11 +2688,11 @@
           <ShiftId>2980f0966b034ca8abd6a824015d3230</ShiftId>
           <SchedProviderList>
             <SchedProvider>
-              <ProviderId>a7cf6c02837d4fb984e97bdaf3a0cdc9</ProviderId>
-              <ScheduledStart>2026-12-30T15:00:00-07:00</ScheduledStart>
-              <ScheduledEnd>2026-12-30T23:00:00-07:00</ScheduledEnd>
-              <WorkedStart>2026-12-30T15:00:00-07:00</WorkedStart>
-              <WorkedEnd>2026-12-30T23:00:00-07:00</WorkedEnd>
+              <ProviderId>a73fa1668e934f1fac07ff7b3464706f</ProviderId>
+              <ScheduledStart>2027-01-28T15:00:00-07:00</ScheduledStart>
+              <ScheduledEnd>2027-01-28T23:00:00-07:00</ScheduledEnd>
+              <WorkedStart>2027-01-28T15:00:00-07:00</WorkedStart>
+              <WorkedEnd>2027-01-28T23:00:00-07:00</WorkedEnd>
             </SchedProvider>
           </SchedProviderList>
         </SchedShift>
@@ -2925,19 +2700,19 @@
           <ShiftId>77cfcf3c76c34942bc2ba824015d5876</ShiftId>
           <SchedProviderList>
             <SchedProvider>
-              <ProviderId>24b131ab8c58434cb12281a1652df689</ProviderId>
-              <ScheduledStart>2026-12-30T23:00:00-07:00</ScheduledStart>
-              <ScheduledEnd>2026-12-31T07:00:00-07:00</ScheduledEnd>
-              <WorkedStart>2026-12-30T23:00:00-07:00</WorkedStart>
-              <WorkedEnd>2026-12-31T07:00:00-07:00</WorkedEnd>
+              <ProviderId>9df10bfe84c64b2d8192b38a015e1063</ProviderId>
+              <ScheduledStart>2027-01-28T23:00:00-07:00</ScheduledStart>
+              <ScheduledEnd>2027-01-29T07:00:00-07:00</ScheduledEnd>
+              <WorkedStart>2027-01-28T23:00:00-07:00</WorkedStart>
+              <WorkedEnd>2027-01-29T07:00:00-07:00</WorkedEnd>
             </SchedProvider>
           </SchedProviderList>
         </SchedShift>
       </SchedShiftList>
     </Day>
     <Day>
-      <DayNumber>31</DayNumber>
-      <DayDate>2026-12-31</DayDate>
+      <DayNumber>29</DayNumber>
+      <DayDate>2027-01-29</DayDate>
       <HolidayName></HolidayName>
       <Comment></Comment>
       <SchedShiftList>
@@ -2945,11 +2720,11 @@
           <ShiftId>59820dc1b98e4f83a7e1a824015ccc89</ShiftId>
           <SchedProviderList>
             <SchedProvider>
-              <ProviderId>a73fa1668e934f1fac07ff7b3464706f</ProviderId>
-              <ScheduledStart>2026-12-31T07:00:00-07:00</ScheduledStart>
-              <ScheduledEnd>2026-12-31T15:00:00-07:00</ScheduledEnd>
-              <WorkedStart>2026-12-31T07:00:00-07:00</WorkedStart>
-              <WorkedEnd>2026-12-31T15:00:00-07:00</WorkedEnd>
+              <ProviderId>cda2beca98f34d0a83cb50c46df9277f</ProviderId>
+              <ScheduledStart>2027-01-29T07:00:00-07:00</ScheduledStart>
+              <ScheduledEnd>2027-01-29T15:00:00-07:00</ScheduledEnd>
+              <WorkedStart>2027-01-29T07:00:00-07:00</WorkedStart>
+              <WorkedEnd>2027-01-29T15:00:00-07:00</WorkedEnd>
             </SchedProvider>
           </SchedProviderList>
         </SchedShift>
@@ -2957,25 +2732,11 @@
           <ShiftId>718a8e2b87df48d0bbe8a824015d02ca</ShiftId>
           <SchedProviderList>
             <SchedProvider>
-              <ProviderId>24b131ab8c58434cb12281a1652df689</ProviderId>
-              <ScheduledStart>2026-12-31T12:00:00-07:00</ScheduledStart>
-              <ScheduledEnd>2026-12-31T15:00:00-07:00</ScheduledEnd>
-              <WorkedStart>2026-12-31T12:00:00-07:00</WorkedStart>
-              <WorkedEnd>2026-12-31T15:00:00-07:00</WorkedEnd>
-            </SchedProvider>
-            <SchedProvider>
-              <ProviderId>a73fa1668e934f1fac07ff7b3464706f</ProviderId>
-              <ScheduledStart>2026-12-31T15:00:00-07:00</ScheduledStart>
-              <ScheduledEnd>2026-12-31T18:00:00-07:00</ScheduledEnd>
-              <WorkedStart>2026-12-31T15:00:00-07:00</WorkedStart>
-              <WorkedEnd>2026-12-31T18:00:00-07:00</WorkedEnd>
-            </SchedProvider>
-            <SchedProvider>
-              <ProviderId>a7cf6c02837d4fb984e97bdaf3a0cdc9</ProviderId>
-              <ScheduledStart>2026-12-31T18:00:00-07:00</ScheduledStart>
-              <ScheduledEnd>2027-01-01T00:00:00-07:00</ScheduledEnd>
-              <WorkedStart>2026-12-31T18:00:00-07:00</WorkedStart>
-              <WorkedEnd>2027-01-01T00:00:00-07:00</WorkedEnd>
+              <ProviderId>15eb6bf6b49e4d3dbc72994d4817efe3</ProviderId>
+              <ScheduledStart>2027-01-29T12:00:00-07:00</ScheduledStart>
+              <ScheduledEnd>2027-01-30T00:00:00-07:00</ScheduledEnd>
+              <WorkedStart>2027-01-29T12:00:00-07:00</WorkedStart>
+              <WorkedEnd>2027-01-30T00:00:00-07:00</WorkedEnd>
             </SchedProvider>
           </SchedProviderList>
         </SchedShift>
@@ -2983,11 +2744,11 @@
           <ShiftId>2980f0966b034ca8abd6a824015d3230</ShiftId>
           <SchedProviderList>
             <SchedProvider>
-              <ProviderId>af6669f8880b41f9842db19500beb8da</ProviderId>
-              <ScheduledStart>2026-12-31T15:00:00-07:00</ScheduledStart>
-              <ScheduledEnd>2026-12-31T23:00:00-07:00</ScheduledEnd>
-              <WorkedStart>2026-12-31T15:00:00-07:00</WorkedStart>
-              <WorkedEnd>2026-12-31T23:00:00-07:00</WorkedEnd>
+              <ProviderId>9df10bfe84c64b2d8192b38a015e1063</ProviderId>
+              <ScheduledStart>2027-01-29T15:00:00-07:00</ScheduledStart>
+              <ScheduledEnd>2027-01-29T23:00:00-07:00</ScheduledEnd>
+              <WorkedStart>2027-01-29T15:00:00-07:00</WorkedStart>
+              <WorkedEnd>2027-01-29T23:00:00-07:00</WorkedEnd>
             </SchedProvider>
           </SchedProviderList>
         </SchedShift>
@@ -2995,11 +2756,123 @@
           <ShiftId>77cfcf3c76c34942bc2ba824015d5876</ShiftId>
           <SchedProviderList>
             <SchedProvider>
-              <ProviderId>69a56c750d8a4c55b3d54877d022bac2</ProviderId>
-              <ScheduledStart>2026-12-31T23:00:00-07:00</ScheduledStart>
-              <ScheduledEnd>2027-01-01T07:00:00-07:00</ScheduledEnd>
-              <WorkedStart>2026-12-31T23:00:00-07:00</WorkedStart>
-              <WorkedEnd>2027-01-01T07:00:00-07:00</WorkedEnd>
+              <ProviderId>24b131ab8c58434cb12281a1652df689</ProviderId>
+              <ScheduledStart>2027-01-29T23:00:00-07:00</ScheduledStart>
+              <ScheduledEnd>2027-01-30T07:00:00-07:00</ScheduledEnd>
+              <WorkedStart>2027-01-29T23:00:00-07:00</WorkedStart>
+              <WorkedEnd>2027-01-30T07:00:00-07:00</WorkedEnd>
+            </SchedProvider>
+          </SchedProviderList>
+        </SchedShift>
+      </SchedShiftList>
+    </Day>
+    <Day>
+      <DayNumber>30</DayNumber>
+      <DayDate>2027-01-30</DayDate>
+      <HolidayName></HolidayName>
+      <Comment></Comment>
+      <SchedShiftList>
+        <SchedShift>
+          <ShiftId>59820dc1b98e4f83a7e1a824015ccc89</ShiftId>
+          <SchedProviderList>
+            <SchedProvider>
+              <ProviderId>cda2beca98f34d0a83cb50c46df9277f</ProviderId>
+              <ScheduledStart>2027-01-30T07:00:00-07:00</ScheduledStart>
+              <ScheduledEnd>2027-01-30T15:00:00-07:00</ScheduledEnd>
+              <WorkedStart>2027-01-30T07:00:00-07:00</WorkedStart>
+              <WorkedEnd>2027-01-30T15:00:00-07:00</WorkedEnd>
+            </SchedProvider>
+          </SchedProviderList>
+        </SchedShift>
+        <SchedShift>
+          <ShiftId>718a8e2b87df48d0bbe8a824015d02ca</ShiftId>
+          <SchedProviderList>
+            <SchedProvider>
+              <ProviderId>acf91725e5ed4744b5c1a32ddf122bc0</ProviderId>
+              <ScheduledStart>2027-01-30T12:00:00-07:00</ScheduledStart>
+              <ScheduledEnd>2027-01-31T00:00:00-07:00</ScheduledEnd>
+              <WorkedStart>2027-01-30T12:00:00-07:00</WorkedStart>
+              <WorkedEnd>2027-01-31T00:00:00-07:00</WorkedEnd>
+            </SchedProvider>
+          </SchedProviderList>
+        </SchedShift>
+        <SchedShift>
+          <ShiftId>2980f0966b034ca8abd6a824015d3230</ShiftId>
+          <SchedProviderList>
+            <SchedProvider>
+              <ProviderId>15eb6bf6b49e4d3dbc72994d4817efe3</ProviderId>
+              <ScheduledStart>2027-01-30T15:00:00-07:00</ScheduledStart>
+              <ScheduledEnd>2027-01-30T23:00:00-07:00</ScheduledEnd>
+              <WorkedStart>2027-01-30T15:00:00-07:00</WorkedStart>
+              <WorkedEnd>2027-01-30T23:00:00-07:00</WorkedEnd>
+            </SchedProvider>
+          </SchedProviderList>
+        </SchedShift>
+        <SchedShift>
+          <ShiftId>77cfcf3c76c34942bc2ba824015d5876</ShiftId>
+          <SchedProviderList>
+            <SchedProvider>
+              <ProviderId>9df10bfe84c64b2d8192b38a015e1063</ProviderId>
+              <ScheduledStart>2027-01-30T23:00:00-07:00</ScheduledStart>
+              <ScheduledEnd>2027-01-31T07:00:00-07:00</ScheduledEnd>
+              <WorkedStart>2027-01-30T23:00:00-07:00</WorkedStart>
+              <WorkedEnd>2027-01-31T07:00:00-07:00</WorkedEnd>
+            </SchedProvider>
+          </SchedProviderList>
+        </SchedShift>
+      </SchedShiftList>
+    </Day>
+    <Day>
+      <DayNumber>31</DayNumber>
+      <DayDate>2027-01-31</DayDate>
+      <HolidayName></HolidayName>
+      <Comment></Comment>
+      <SchedShiftList>
+        <SchedShift>
+          <ShiftId>59820dc1b98e4f83a7e1a824015ccc89</ShiftId>
+          <SchedProviderList>
+            <SchedProvider>
+              <ProviderId>e586b25fbe404794ad24b3ae0064c372</ProviderId>
+              <ScheduledStart>2027-01-31T07:00:00-07:00</ScheduledStart>
+              <ScheduledEnd>2027-01-31T15:00:00-07:00</ScheduledEnd>
+              <WorkedStart>2027-01-31T07:00:00-07:00</WorkedStart>
+              <WorkedEnd>2027-01-31T15:00:00-07:00</WorkedEnd>
+            </SchedProvider>
+          </SchedProviderList>
+        </SchedShift>
+        <SchedShift>
+          <ShiftId>718a8e2b87df48d0bbe8a824015d02ca</ShiftId>
+          <SchedProviderList>
+            <SchedProvider>
+              <ProviderId>cda2beca98f34d0a83cb50c46df9277f</ProviderId>
+              <ScheduledStart>2027-01-31T12:00:00-07:00</ScheduledStart>
+              <ScheduledEnd>2027-02-01T00:00:00-07:00</ScheduledEnd>
+              <WorkedStart>2027-01-31T12:00:00-07:00</WorkedStart>
+              <WorkedEnd>2027-02-01T00:00:00-07:00</WorkedEnd>
+            </SchedProvider>
+          </SchedProviderList>
+        </SchedShift>
+        <SchedShift>
+          <ShiftId>2980f0966b034ca8abd6a824015d3230</ShiftId>
+          <SchedProviderList>
+            <SchedProvider>
+              <ProviderId>a73fa1668e934f1fac07ff7b3464706f</ProviderId>
+              <ScheduledStart>2027-01-31T15:00:00-07:00</ScheduledStart>
+              <ScheduledEnd>2027-01-31T23:00:00-07:00</ScheduledEnd>
+              <WorkedStart>2027-01-31T15:00:00-07:00</WorkedStart>
+              <WorkedEnd>2027-01-31T23:00:00-07:00</WorkedEnd>
+            </SchedProvider>
+          </SchedProviderList>
+        </SchedShift>
+        <SchedShift>
+          <ShiftId>77cfcf3c76c34942bc2ba824015d5876</ShiftId>
+          <SchedProviderList>
+            <SchedProvider>
+              <ProviderId>64cdb51801324fe89aa0663d0c8ab79f</ProviderId>
+              <ScheduledStart>2027-01-31T23:00:00-07:00</ScheduledStart>
+              <ScheduledEnd>2027-02-01T07:00:00-07:00</ScheduledEnd>
+              <WorkedStart>2027-01-31T23:00:00-07:00</WorkedStart>
+              <WorkedEnd>2027-02-01T07:00:00-07:00</WorkedEnd>
             </SchedProvider>
           </SchedProviderList>
         </SchedShift>
