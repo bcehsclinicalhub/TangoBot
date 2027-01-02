@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <Schedule xmlns="https://bytebloc.com" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="https://bytebloc.com https://ca.bytebloc.com/sk/Content/xsd/MainScheduleV5.xsd">
   <ScheduleInfo xmlns="">
-    <DataOutputDate>2027-01-01T18:24:55-06:00</DataOutputDate>
+    <DataOutputDate>2027-01-02T01:13:30-06:00</DataOutputDate>
     <SchedId>6a0919bb80c04993af89b515010803d5</SchedId>
     <SchedTitle>EPOS Final January 2027</SchedTitle>
     <SchedDesc>As-worked</SchedDesc>
